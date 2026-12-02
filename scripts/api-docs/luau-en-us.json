@@ -51,10 +51,10 @@
     "code_sample": ""
   },
   "@luau/global/math.abs/param/0": {
-    "documentation": ""
+    "documentation": "The number to return the absolute value of."
   },
   "@luau/global/math.abs/return/0": {
-    "documentation": ""
+    "documentation": "The absolute value of <code>x</code>."
   },
   "@luau/global/math.abs": {
     "documentation": "Returns the absolute value of <code>x</code>.",
@@ -68,13 +68,13 @@
       "@luau/global/math.abs/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.abs(-5)) --> 5\nprint(math.abs(5)) --> 5\nprint(math.abs(-0.25)) --> 0.25\n\n-- Distance between two values regardless of order\nlocal function distance(a, b)\n\treturn math.abs(a - b)\nend\nprint(distance(3, 10), distance(10, 3)) --> 7 7"
   },
   "@luau/global/math.acos/param/0": {
-    "documentation": ""
+    "documentation": "The cosine value, between <code>-1</code> and <code>1</code>."
   },
   "@luau/global/math.acos/return/0": {
-    "documentation": ""
+    "documentation": "The angle in radians whose cosine is <code>x</code>, in the range <code>[0, pi]</code>."
   },
   "@luau/global/math.acos": {
     "documentation": "Returns the arc cosine of <code>x</code>.",
@@ -88,13 +88,13 @@
       "@luau/global/math.acos/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.acos(1)) --> 0\nprint(math.acos(0) == math.pi / 2) --> true\nprint(math.acos(-1) == math.pi) --> true\n\n-- Angle between two unit vectors from their dot product\nlocal dot = 0.5\nprint(math.floor(math.deg(math.acos(dot)) + 0.5)) --> 60"
   },
   "@luau/global/math.asin/param/0": {
-    "documentation": ""
+    "documentation": "The sine value, between <code>-1</code> and <code>1</code>."
   },
   "@luau/global/math.asin/return/0": {
-    "documentation": ""
+    "documentation": "The angle in radians whose sine is <code>x</code>, in the range <code>[-pi/2, pi/2]</code>."
   },
   "@luau/global/math.asin": {
     "documentation": "Returns the arc sine of <code>x</code>.",
@@ -108,13 +108,13 @@
       "@luau/global/math.asin/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.asin(0)) --> 0\nprint(math.asin(1) == math.pi / 2) --> true\nprint(math.asin(-1) == -math.pi / 2) --> true\n\n-- Angle of a slope that rises 1 unit over a 2 unit hypotenuse\nprint(math.floor(math.deg(math.asin(1 / 2)) + 0.5)) --> 30"
   },
   "@luau/global/math.atan/param/0": {
-    "documentation": ""
+    "documentation": "The value to compute the arc tangent of."
   },
   "@luau/global/math.atan/return/0": {
-    "documentation": ""
+    "documentation": "The arc tangent of <code>x</code> in radians, in the range <code>[-pi/2, pi/2]</code>."
   },
   "@luau/global/math.atan": {
     "documentation": "Returns the arc tangent of <code>x</code> in radians.",
@@ -128,16 +128,16 @@
       "@luau/global/math.atan/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.atan(0)) --> 0\nprint(math.atan(1) == math.pi / 4) --> true\nprint(math.deg(math.atan(1))) --> 45\n\n-- The result approaches pi / 2 for large inputs\nprint(math.atan(math.huge) == math.pi / 2) --> true"
   },
   "@luau/global/math.atan2/param/0": {
-    "documentation": ""
+    "documentation": "The <strong>Y</strong> coordinate."
   },
   "@luau/global/math.atan2/param/1": {
-    "documentation": ""
+    "documentation": "The <strong>X</strong> coordinate."
   },
   "@luau/global/math.atan2/return/0": {
-    "documentation": ""
+    "documentation": "The arc tangent of <code>y</code>/<code>x</code> in radians, in the range <code>[-pi, pi]</code>."
   },
   "@luau/global/math.atan2": {
     "documentation": "Returns the arc tangent of <code>y</code>/<code>x</code> (in radians) while using the signs of both parameters to find the quadrant of the result.",
@@ -155,13 +155,13 @@
       "@luau/global/math.atan2/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "-- atan2 uses the signs of both arguments to pick the quadrant\nprint(math.deg(math.atan2(1, 1))) --> 45\nprint(math.deg(math.atan2(1, -1))) --> 135\nprint(math.deg(math.atan2(-1, -1))) --> -135\n\n-- A zero x is handled correctly, unlike math.atan(y / x)\nprint(math.deg(math.atan2(1, 0))) --> 90\nprint(math.atan2(0, -1) == math.pi) --> true"
   },
   "@luau/global/math.ceil/param/0": {
-    "documentation": ""
+    "documentation": "The number to round up."
   },
   "@luau/global/math.ceil/return/0": {
-    "documentation": ""
+    "documentation": "The smallest integer greater than or equal to <code>x</code>."
   },
   "@luau/global/math.ceil": {
     "documentation": "Returns the smallest integer larger than or equal to <code>x</code>.",
@@ -175,19 +175,19 @@
       "@luau/global/math.ceil/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.ceil(4.1)) --> 5\nprint(math.ceil(4)) --> 4\nprint(math.ceil(-4.9)) --> -4\n\n-- Number of pages needed for 23 items at 10 per page\nprint(math.ceil(23 / 10)) --> 3"
   },
   "@luau/global/math.clamp/param/0": {
-    "documentation": ""
+    "documentation": "The number to clamp."
   },
   "@luau/global/math.clamp/param/1": {
-    "documentation": ""
+    "documentation": "The minimum value of the range."
   },
   "@luau/global/math.clamp/param/2": {
-    "documentation": ""
+    "documentation": "The maximum value of the range; must be greater than or equal to <code>min</code>."
   },
   "@luau/global/math.clamp/return/0": {
-    "documentation": ""
+    "documentation": "<code>x</code> constrained to the range <code>[</code>min<code>,</code>max<code>]</code>."
   },
   "@luau/global/math.clamp": {
     "documentation": "Returns a number between <code>min</code> and <code>max</code>, inclusive.",
@@ -209,13 +209,13 @@
       "@luau/global/math.clamp/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.clamp(5, 0, 10)) --> 5\nprint(math.clamp(-3, 0, 10)) --> 0\nprint(math.clamp(42, 0, 10)) --> 10\n\n-- Keep a health value inside its valid range\nlocal health = 100\nhealth = math.clamp(health - 130, 0, 100)\nprint(health) --> 0"
   },
   "@luau/global/math.cos/param/0": {
-    "documentation": ""
+    "documentation": "The angle in radians."
   },
   "@luau/global/math.cos/return/0": {
-    "documentation": ""
+    "documentation": "The cosine of <code>x</code>."
   },
   "@luau/global/math.cos": {
     "documentation": "Returns the cosine of <code>x</code>, assumed to be in radians.",
@@ -229,13 +229,13 @@
       "@luau/global/math.cos/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.cos(0)) --> 1\nprint(math.cos(math.pi)) --> -1\n\n-- The argument is in radians, so convert degrees first\nlocal angle = math.rad(60)\nprint(math.floor(math.cos(angle) * 1000 + 0.5) / 1000) --> 0.5"
   },
   "@luau/global/math.cosh/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the hyperbolic cosine of."
   },
   "@luau/global/math.cosh/return/0": {
-    "documentation": ""
+    "documentation": "The hyperbolic cosine of <code>x</code>."
   },
   "@luau/global/math.cosh": {
     "documentation": "Returns the hyperbolic cosine of <code>x</code>.",
@@ -252,10 +252,10 @@
     "code_sample": ""
   },
   "@luau/global/math.deg/param/0": {
-    "documentation": ""
+    "documentation": "The angle in radians to convert."
   },
   "@luau/global/math.deg/return/0": {
-    "documentation": ""
+    "documentation": "The angle <code>x</code> converted to degrees."
   },
   "@luau/global/math.deg": {
     "documentation": "Returns the angle <code>x</code> (given in radians) in degrees.",
@@ -269,13 +269,13 @@
       "@luau/global/math.deg/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.deg(math.pi)) --> 180\nprint(math.deg(math.pi / 2)) --> 90\nprint(math.deg(0)) --> 0\n\n-- Trigonometric functions return radians; convert for display\nprint(math.deg(math.atan2(1, 1))) --> 45"
   },
   "@luau/global/math.exp/param/0": {
-    "documentation": ""
+    "documentation": "The exponent."
   },
   "@luau/global/math.exp/return/0": {
-    "documentation": ""
+    "documentation": "The value of <code>e</code> raised to the power <code>x</code>."
   },
   "@luau/global/math.exp": {
     "documentation": "Returns the value <code>e</code>^<code>x</code>.",
@@ -289,13 +289,13 @@
       "@luau/global/math.exp/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.exp(0)) --> 1\nprint(math.exp(1) == math.e) --> true\n\n-- exp is the inverse of the natural logarithm\nprint(math.floor(math.log(math.exp(3)) + 0.5)) --> 3"
   },
   "@luau/global/math.floor/param/0": {
-    "documentation": ""
+    "documentation": "The number to round down."
   },
   "@luau/global/math.floor/return/0": {
-    "documentation": ""
+    "documentation": "The largest integer less than or equal to <code>x</code>."
   },
   "@luau/global/math.floor": {
     "documentation": "Returns the largest integer smaller than or equal to <code>x</code>.",
@@ -309,16 +309,16 @@
       "@luau/global/math.floor/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.floor(4.9)) --> 4\nprint(math.floor(4)) --> 4\n\n-- Negative numbers round toward negative infinity, not toward zero\nprint(math.floor(-4.1)) --> -5\n\n-- Snap a coordinate to a grid of size 4\nlocal grid = 4\nprint(math.floor(13.7 / grid) * grid) --> 12"
   },
   "@luau/global/math.fmod/param/0": {
-    "documentation": ""
+    "documentation": "The dividend."
   },
   "@luau/global/math.fmod/param/1": {
-    "documentation": ""
+    "documentation": "The divisor."
   },
   "@luau/global/math.fmod/return/0": {
-    "documentation": ""
+    "documentation": "The remainder of the division of <code>x</code> by <code>y</code>."
   },
   "@luau/global/math.fmod": {
     "documentation": "Returns the remainder of the division of <code>x</code> by <code>y</code> that rounds the quotient towards zero.",
@@ -336,16 +336,16 @@
       "@luau/global/math.fmod/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.fmod(7, 3)) --> 1\n\n-- The quotient rounds toward zero, so the result keeps the sign of the dividend\nprint(math.fmod(-7, 3)) --> -1\n\n-- The % operator rounds toward negative infinity instead\nprint(-7 % 3) --> 2"
   },
   "@luau/global/math.frexp/param/0": {
-    "documentation": ""
+    "documentation": "The number to decompose into mantissa and exponent."
   },
   "@luau/global/math.frexp/return/0": {
-    "documentation": ""
+    "documentation": "The mantissa <code>m</code>, a value whose absolute value is in <code>[0.5, 1)</code> or zero."
   },
   "@luau/global/math.frexp/return/1": {
-    "documentation": ""
+    "documentation": "The exponent <code>e</code> such that <code>x = m * 2^e</code>."
   },
   "@luau/global/math.frexp": {
     "documentation": "Returns <code>m</code> and <code>e</code> such that <code>x</code> = <code>m</code>*<code>2</code>^<code>e</code>.",
@@ -360,13 +360,13 @@
       "@luau/global/math.frexp/return/1"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "local mantissa, exponent = math.frexp(8)\nprint(mantissa, exponent) --> 0.5 4\n\n-- x == m * 2^e, with abs(m) in [0.5, 1)\nprint(mantissa * 2 ^ exponent) --> 8\nprint(math.frexp(-12)) --> -0.75 4\nprint(math.frexp(0)) --> 0 0"
   },
   "@luau/global/math.isfinite/param/0": {
-    "documentation": ""
+    "documentation": "The number to test."
   },
   "@luau/global/math.isfinite/return/0": {
-    "documentation": ""
+    "documentation": "True if <code>x</code> is neither NaN nor infinity, false otherwise."
   },
   "@luau/global/math.isfinite": {
     "documentation": "Returns true if <code>x</code> is a finite number.",
@@ -380,13 +380,13 @@
       "@luau/global/math.isfinite/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.isfinite(1.5)) --> true\nprint(math.isfinite(math.huge)) --> false\nprint(math.isfinite(-math.huge)) --> false\nprint(math.isfinite(math.nan)) --> false\n\n-- Reject bad results of a calculation\nlocal ratio = 1 / 0\nprint(math.isfinite(ratio) and ratio or 0) --> 0"
   },
   "@luau/global/math.isinf/param/0": {
-    "documentation": ""
+    "documentation": "The number to test."
   },
   "@luau/global/math.isinf/return/0": {
-    "documentation": ""
+    "documentation": "True if <code>x</code> is positive or negative infinity, false otherwise."
   },
   "@luau/global/math.isinf": {
     "documentation": "Returns true if <code>x</code> is positive or negative infinity and false otherwise.",
@@ -400,13 +400,13 @@
       "@luau/global/math.isinf/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.isinf(math.huge)) --> true\nprint(math.isinf(-math.huge)) --> true\nprint(math.isinf(100)) --> false\n\n-- NaN is not infinite\nprint(math.isinf(math.nan)) --> false"
   },
   "@luau/global/math.isnan/param/0": {
-    "documentation": ""
+    "documentation": "The number to test."
   },
   "@luau/global/math.isnan/return/0": {
-    "documentation": ""
+    "documentation": "True if <code>x</code> is NaN, false otherwise."
   },
   "@luau/global/math.isnan": {
     "documentation": "Returns true if <code>x</code> is not a number (NaN) and false otherwise.",
@@ -420,16 +420,16 @@
       "@luau/global/math.isnan/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.isnan(math.nan)) --> true\nprint(math.isnan(0 / 0)) --> true\nprint(math.isnan(1)) --> false\n\n-- A NaN never equals itself, so == cannot detect it\nlocal value = math.nan\nprint(value == value) --> false"
   },
   "@luau/global/math.ldexp/param/0": {
-    "documentation": ""
+    "documentation": "The mantissa value."
   },
   "@luau/global/math.ldexp/param/1": {
-    "documentation": ""
+    "documentation": "The integer exponent."
   },
   "@luau/global/math.ldexp/return/0": {
-    "documentation": ""
+    "documentation": "The value <code>x * 2^e</code>."
   },
   "@luau/global/math.ldexp": {
     "documentation": "Returns <code>x</code>*<code>2</code>^<code>e</code> (<code>e</code> should be an integer).",
@@ -447,7 +447,7 @@
       "@luau/global/math.ldexp/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.ldexp(1, 3)) --> 8\nprint(math.ldexp(0.5, 4)) --> 8\nprint(math.ldexp(3, -1)) --> 1.5\n\n-- ldexp reverses frexp\nlocal mantissa, exponent = math.frexp(40)\nprint(math.ldexp(mantissa, exponent)) --> 40"
   },
   "@luau/global/math.lerp/param/0": {
     "documentation": "The starting value."
@@ -481,16 +481,16 @@
       "@luau/global/math.lerp/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.lerp(10, 20, 0)) --> 10\nprint(math.lerp(10, 20, 0.5)) --> 15\nprint(math.lerp(10, 20, 1)) --> 20\n\n-- Values of t outside 0 to 1 extrapolate\nprint(math.lerp(10, 20, 1.5)) --> 25\nprint(math.lerp(10, 20, -1)) --> 0"
   },
   "@luau/global/math.log/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the logarithm of."
   },
   "@luau/global/math.log/param/1": {
     "documentation": "The base of the logarithm, the constant <code>e</code> by default."
   },
   "@luau/global/math.log/return/0": {
-    "documentation": ""
+    "documentation": "The logarithm of <code>x</code> in the given base."
   },
   "@luau/global/math.log": {
     "documentation": "Returns the logarithm of <code>x</code> using the given base.",
@@ -508,13 +508,13 @@
       "@luau/global/math.log/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "-- With no base, this is the natural logarithm\nprint(math.log(math.e)) --> 1\nprint(math.log(1)) --> 0\n\n-- With a base\nprint(math.log(8, 2)) --> 3\nprint(math.log(1000, 10)) --> 3\n\n-- Number of bits needed to represent 255\nprint(math.floor(math.log(255, 2)) + 1) --> 8"
   },
   "@luau/global/math.log10/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the base-10 logarithm of."
   },
   "@luau/global/math.log10/return/0": {
-    "documentation": ""
+    "documentation": "The base-10 logarithm of <code>x</code>."
   },
   "@luau/global/math.log10": {
     "documentation": "Returns the base-10 logarithm of <code>x</code>.",
@@ -528,7 +528,7 @@
       "@luau/global/math.log10/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.log10(1)) --> 0\nprint(math.log10(100)) --> 2\nprint(math.log10(0.001)) --> -3\n\n-- Number of decimal digits in a positive integer\nlocal n = 12345\nprint(math.floor(math.log10(n)) + 1) --> 5"
   },
   "@luau/global/math.map/param/0": {
     "documentation": "The number to be mapped."
@@ -576,16 +576,16 @@
       "@luau/global/math.map/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.map(5, 0, 10, 0, 100)) --> 50\n\n-- Convert a 0-255 color channel to the 0-1 range\nprint(math.map(255, 0, 255, 0, 1)) --> 1\n\n-- The output range may be reversed\nprint(math.map(25, 0, 100, 1, 0)) --> 0.75\n\n-- Values outside the input range are extrapolated, not clamped\nprint(math.map(20, 0, 10, 0, 100)) --> 200"
   },
   "@luau/global/math.max/param/0": {
-    "documentation": ""
+    "documentation": "The first number to compare."
   },
   "@luau/global/math.max/param/1": {
-    "documentation": ""
+    "documentation": "Additional numbers to compare."
   },
   "@luau/global/math.max/return/0": {
-    "documentation": ""
+    "documentation": "The largest value among all arguments."
   },
   "@luau/global/math.max": {
     "documentation": "Returns the maximum value among the numbers passed to the function.",
@@ -603,16 +603,16 @@
       "@luau/global/math.max/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.max(3, 9, 5)) --> 9\nprint(math.max(-1, -7)) --> -1\n\n-- Unpack a table to find its largest value\nlocal scores = {42, 17, 88, 63}\nprint(math.max(table.unpack(scores))) --> 88"
   },
   "@luau/global/math.min/param/0": {
-    "documentation": ""
+    "documentation": "The first number to compare."
   },
   "@luau/global/math.min/param/1": {
-    "documentation": ""
+    "documentation": "Additional numbers to compare."
   },
   "@luau/global/math.min/return/0": {
-    "documentation": ""
+    "documentation": "The smallest value among all arguments."
   },
   "@luau/global/math.min": {
     "documentation": "Returns the minimum value among the numbers passed to the function.",
@@ -630,16 +630,16 @@
       "@luau/global/math.min/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.min(3, 9, 5)) --> 3\nprint(math.min(-1, -7)) --> -7\n\n-- Cap a value at an upper limit\nlocal requested = 250\nprint(math.min(requested, 100)) --> 100"
   },
   "@luau/global/math.modf/param/0": {
-    "documentation": ""
+    "documentation": "The number to split into integral and fractional parts."
   },
   "@luau/global/math.modf/return/0": {
-    "documentation": ""
+    "documentation": "The integral part of <code>x</code>."
   },
   "@luau/global/math.modf/return/1": {
-    "documentation": ""
+    "documentation": "The fractional part of <code>x</code>."
   },
   "@luau/global/math.modf": {
     "documentation": "Returns two numbers: the integral part of <code>x</code> and the fractional part of <code>x</code>.",
@@ -654,19 +654,19 @@
       "@luau/global/math.modf/return/1"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "local integral, fractional = math.modf(3.25)\nprint(integral, fractional) --> 3 0.25\n\n-- Both parts keep the sign of the input\nprint(math.modf(-3.25)) --> -3 -0.25"
   },
   "@luau/global/math.noise/param/0": {
-    "documentation": ""
+    "documentation": "The <strong>X</strong> coordinate of the sample point."
   },
   "@luau/global/math.noise/param/1": {
-    "documentation": ""
+    "documentation": "The <strong>Y</strong> coordinate of the sample point."
   },
   "@luau/global/math.noise/param/2": {
-    "documentation": ""
+    "documentation": "The <strong>Z</strong> coordinate of the sample point."
   },
   "@luau/global/math.noise/return/0": {
-    "documentation": ""
+    "documentation": "A Perlin noise value, typically between <code>-1</code> and <code>1</code>."
   },
   "@luau/global/math.noise": {
     "documentation": "Returns a Perlin noise value.",
@@ -691,13 +691,13 @@
     "code_sample": ""
   },
   "@luau/global/math.pow/param/0": {
-    "documentation": ""
+    "documentation": "The base value."
   },
   "@luau/global/math.pow/param/1": {
-    "documentation": ""
+    "documentation": "The exponent value."
   },
   "@luau/global/math.pow/return/0": {
-    "documentation": ""
+    "documentation": "The value <code>x</code> raised to the power <code>y</code>."
   },
   "@luau/global/math.pow": {
     "documentation": "Returns <code>x</code>^<code>y</code>.",
@@ -715,13 +715,13 @@
       "@luau/global/math.pow/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.pow(2, 10)) --> 1024\nprint(math.pow(9, 0.5)) --> 3\nprint(math.pow(2, -1)) --> 0.5\n\n-- Equivalent to the ^ operator\nprint(math.pow(5, 3) == 5 ^ 3) --> true"
   },
   "@luau/global/math.rad/param/0": {
-    "documentation": ""
+    "documentation": "The angle in degrees to convert."
   },
   "@luau/global/math.rad/return/0": {
-    "documentation": ""
+    "documentation": "The angle <code>x</code> converted to radians."
   },
   "@luau/global/math.rad": {
     "documentation": "Returns the angle <code>x</code> (given in degrees) in radians.",
@@ -735,16 +735,16 @@
       "@luau/global/math.rad/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.rad(180) == math.pi) --> true\nprint(math.rad(90) == math.pi / 2) --> true\nprint(math.rad(0)) --> 0\n\n-- Trigonometric functions take radians, so convert degrees first\nprint(math.floor(math.sin(math.rad(30)) * 1000 + 0.5) / 1000) --> 0.5"
   },
   "@luau/global/math.random/param/0": {
-    "documentation": ""
+    "documentation": "When used alone, the upper bound of the integer range, which must be at least <code>1</code> (the lower bound is <code>1</code>). When used with <code>n</code>, the lower bound."
   },
   "@luau/global/math.random/param/1": {
-    "documentation": ""
+    "documentation": "The upper bound of the integer range. Must be at least <code>m</code>."
   },
   "@luau/global/math.random/return/0": {
-    "documentation": ""
+    "documentation": "A pseudo-random number within the specified range."
   },
   "@luau/global/math.random": {
     "documentation": "Returns a random number within the range provided.",
@@ -765,7 +765,7 @@
     "code_sample": ""
   },
   "@luau/global/math.randomseed/param/0": {
-    "documentation": ""
+    "documentation": "The seed value for the pseudo-random number generator."
   },
   "@luau/global/math.randomseed": {
     "documentation": "Sets <code>x</code> as the seed for the pseudo-random generator.",
@@ -783,7 +783,7 @@
     "documentation": "The value to be rounded."
   },
   "@luau/global/math.round/return/0": {
-    "documentation": ""
+    "documentation": "The nearest integer to <code>x</code>, rounding away from zero for midpoints."
   },
   "@luau/global/math.round": {
     "documentation": "Returns the integer with the smallest difference between it and the given number.",
@@ -797,13 +797,13 @@
       "@luau/global/math.round/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.round(5.8)) --> 6\nprint(math.round(5.2)) --> 5\n\n-- Midpoints round away from zero\nprint(math.round(0.5)) --> 1\nprint(math.round(-0.5)) --> -1\nprint(math.round(2.5)) --> 3\n\n-- Round to two decimal places\nprint(math.round(3.14159 * 100) / 100) --> 3.14"
   },
   "@luau/global/math.sign/param/0": {
-    "documentation": ""
+    "documentation": "The number to determine the sign of."
   },
   "@luau/global/math.sign/return/0": {
-    "documentation": ""
+    "documentation": "<code>-1</code> if <code>x</code> is negative, <code>0</code> if <code>x</code> is zero, or <code>1</code> if <code>x</code> is positive."
   },
   "@luau/global/math.sign": {
     "documentation": "Returns <code>-1</code> if <code>x</code> is less than <code>0</code>, <code>0</code> if <code>x</code> equals <code>0</code>, or <code>1</code> if <code>x</code> is greater than <code>0</code>.",
@@ -817,13 +817,13 @@
       "@luau/global/math.sign/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.sign(-12)) --> -1\nprint(math.sign(0)) --> 0\nprint(math.sign(7.5)) --> 1\n\n-- Move toward a target without overshooting direction\nlocal position, target = 10, 4\nposition += math.sign(target - position)\nprint(position) --> 9"
   },
   "@luau/global/math.sin/param/0": {
-    "documentation": ""
+    "documentation": "The angle in radians."
   },
   "@luau/global/math.sin/return/0": {
-    "documentation": ""
+    "documentation": "The sine of <code>x</code>."
   },
   "@luau/global/math.sin": {
     "documentation": "Returns the sine of <code>x</code>, assumed to be in radians.",
@@ -837,13 +837,13 @@
       "@luau/global/math.sin/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.sin(0)) --> 0\nprint(math.sin(math.pi / 2)) --> 1\n\n-- The argument is in radians, so convert degrees first\nprint(math.floor(math.sin(math.rad(30)) * 1000 + 0.5) / 1000) --> 0.5\n\n-- sin^2 + cos^2 == 1\nlocal angle = 1.2\nprint(math.abs(math.sin(angle) ^ 2 + math.cos(angle) ^ 2 - 1) < 1e-12) --> true"
   },
   "@luau/global/math.sinh/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the hyperbolic sine of."
   },
   "@luau/global/math.sinh/return/0": {
-    "documentation": ""
+    "documentation": "The hyperbolic sine of <code>x</code>."
   },
   "@luau/global/math.sinh": {
     "documentation": "Returns the hyperbolic sine of <code>x</code>.",
@@ -860,10 +860,10 @@
     "code_sample": ""
   },
   "@luau/global/math.sqrt/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the square root of."
   },
   "@luau/global/math.sqrt/return/0": {
-    "documentation": ""
+    "documentation": "The square root of <code>x</code>."
   },
   "@luau/global/math.sqrt": {
     "documentation": "Returns the square root of <code>x</code>.",
@@ -877,13 +877,13 @@
       "@luau/global/math.sqrt/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.sqrt(16)) --> 4\nprint(math.sqrt(2) == math.sqrt2) --> true\n\n-- Same as raising to the power 0.5\nprint(math.sqrt(49) == 49 ^ 0.5) --> true\n\n-- Distance between two points\nlocal dx, dy = 3, 4\nprint(math.sqrt(dx * dx + dy * dy)) --> 5"
   },
   "@luau/global/math.tan/param/0": {
-    "documentation": ""
+    "documentation": "The angle in radians."
   },
   "@luau/global/math.tan/return/0": {
-    "documentation": ""
+    "documentation": "The tangent of <code>x</code>."
   },
   "@luau/global/math.tan": {
     "documentation": "Returns the tangent of <code>x</code>, assumed to be in radians.",
@@ -900,10 +900,10 @@
     "code_sample": ""
   },
   "@luau/global/math.tanh/param/0": {
-    "documentation": ""
+    "documentation": "The number to compute the hyperbolic tangent of."
   },
   "@luau/global/math.tanh/return/0": {
-    "documentation": ""
+    "documentation": "The hyperbolic tangent of <code>x</code>."
   },
   "@luau/global/math.tanh": {
     "documentation": "Returns the hyperbolic tangent of <code>x</code>.",
@@ -917,42 +917,42 @@
       "@luau/global/math.tanh/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.tanh(0)) --> 0\nprint(math.tanh(-1) == -math.tanh(1)) --> true\n\n-- The output approaches 1 for large inputs, squashing any value into (-1, 1)\nprint(math.tanh(20) > 0.999999) --> true"
   },
   "@luau/global/math.e": {
     "documentation": "The value of Euler's number, e.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.e) --> 2.718281828459045\nprint(math.exp(1) == math.e) --> true\n\n-- Continuous compounding: principal * e^(rate * years)\nlocal principal = 100\nlocal rate = 0.05\nlocal years = 10\nprint(math.floor(principal * math.e ^ (rate * years) * 100) / 100) --> 164.87"
   },
   "@luau/global/math.huge": {
     "documentation": "Returns a value larger than or equal to any other numerical value (about 2<sup>1024</sup>).",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.huge) --> inf\nprint(-math.huge) --> -inf\nprint(1 / 0 == math.huge) --> true\n\n-- Useful as a starting value when searching for a minimum\nlocal distances = {12.5, 3.75, 8}\nlocal closest = math.huge\nfor _, distance in distances do\n\tclosest = math.min(closest, distance)\nend\nprint(closest) --> 3.75"
   },
   "@luau/global/math.nan": {
     "documentation": "A NaN value, as defined by the IEEE 754 standard.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "local value = math.nan\nprint(value == math.nan) --> false\nprint(value == value) --> false\nprint(math.isnan(value)) --> true\n\n-- NaN also results from undefined operations\nprint(math.isnan(0 / 0)) --> true"
   },
   "@luau/global/math.phi": {
     "documentation": "The value of the golden ratio.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.phi) --> 1.618033988749895\n\n-- The golden ratio satisfies phi^2 == phi + 1\nprint(math.abs(math.phi ^ 2 - (math.phi + 1)) < 1e-12) --> true\n\n-- Split a length of 100 into golden sections\nlocal long = 100 / math.phi\nprint(math.floor(long * 100) / 100) --> 61.8"
   },
   "@luau/global/math.pi": {
     "documentation": "The value of pi.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.pi) --> 3.141592653589793\n\nlocal radius = 2\nprint(math.floor(math.pi * radius ^ 2 * 100) / 100) --> 12.56\n\n-- Half a turn in radians is 180 degrees\nprint(math.deg(math.pi)) --> 180"
   },
   "@luau/global/math.sqrt2": {
     "documentation": "The value of the square root of 2.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.sqrt2) --> 1.4142135623730951\nprint(math.sqrt2 == math.sqrt(2)) --> true\n\n-- The diagonal of a unit square is sqrt(2)\nlocal side = 1\nprint(math.sqrt(side ^ 2 + side ^ 2) == side * math.sqrt2) --> true"
   },
   "@luau/global/math.tau": {
     "documentation": "The value of tau, which is defined as <code>2 * math.pi</code>.",
     "learn_more_link": "https://luau.org/library/#math-library",
-    "code_sample": ""
+    "code_sample": "print(math.tau) --> 6.283185307179586\nprint(math.tau == 2 * math.pi) --> true\n\n-- tau is one full turn in radians\nprint(math.deg(math.tau)) --> 360\nprint(math.floor(math.tau * 5) / 5) --> 6.2"
   },
   "@luau/global/bit32": {
     "documentation": "A library of functions to perform bitwise operations.",
@@ -983,7 +983,7 @@
     "documentation": "The integer number of bits to shift by."
   },
   "@luau/global/bit32.arshift/return/0": {
-    "documentation": ""
+    "documentation": "The result of arithmetically shifting <code>x</code> by <code>disp</code> bits to the right."
   },
   "@luau/global/bit32.arshift": {
     "documentation": "Returns a number after its bits have been arithmetically shifted to the right by a given displacement.",
@@ -1001,13 +1001,13 @@
       "@luau/global/bit32.arshift/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.arshift(0x00000100, 4)) --> 16\n\n-- The sign bit is copied into the vacated bits on the left\nprint(bit32.arshift(0x80000000, 4) == 0xF8000000) --> true\n\n-- Large displacements shift every original bit out\nprint(bit32.arshift(0x80000000, 40) == 0xFFFFFFFF) --> true\nprint(bit32.arshift(0x7FFFFFFF, 40)) --> 0\n\n-- Negative displacements shift left\nprint(bit32.arshift(1, -3)) --> 8"
   },
   "@luau/global/bit32.band/param/0": {
-    "documentation": ""
+    "documentation": "The numbers to combine with bitwise AND."
   },
   "@luau/global/bit32.band/return/0": {
-    "documentation": ""
+    "documentation": "The bitwise AND of all provided numbers."
   },
   "@luau/global/bit32.band": {
     "documentation": "Returns the bitwise AND of all provided numbers.",
@@ -1021,13 +1021,13 @@
       "@luau/global/bit32.band/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.band(0xFF, 0x0F)) --> 15\n\n-- Masking keeps only the bits set in the mask\nlocal color = 0x336699\nlocal green = bit32.band(bit32.rshift(color, 8), 0xFF)\nprint(green) --> 102\n\n-- Any number of arguments are combined\nprint(bit32.band(0b1110, 0b0111, 0b0110)) --> 6"
   },
   "@luau/global/bit32.bnot/param/0": {
-    "documentation": ""
+    "documentation": "The number to negate."
   },
   "@luau/global/bit32.bnot/return/0": {
-    "documentation": ""
+    "documentation": "The bitwise negation of <code>x</code>."
   },
   "@luau/global/bit32.bnot": {
     "documentation": "Returns the bitwise negation of a given number.",
@@ -1041,13 +1041,13 @@
       "@luau/global/bit32.bnot/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.bnot(0) == 0xFFFFFFFF) --> true\nprint(bit32.bnot(0xF0) == 0xFFFFFF0F) --> true\n\n-- Negation is an involution\nprint(bit32.bnot(bit32.bnot(1234))) --> 1234\n\nlocal x = 0xF0\nprint(bit32.bnot(x) == (-1 - x) % 2^32) --> true"
   },
   "@luau/global/bit32.bor/param/0": {
-    "documentation": ""
+    "documentation": "The numbers to combine with bitwise OR."
   },
   "@luau/global/bit32.bor/return/0": {
-    "documentation": ""
+    "documentation": "The bitwise OR of all provided numbers."
   },
   "@luau/global/bit32.bor": {
     "documentation": "Returns the bitwise OR of all provided numbers.",
@@ -1061,13 +1061,13 @@
       "@luau/global/bit32.bor/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.bor(0xF0, 0x0F)) --> 255\n\n-- Combine flags into a single bitmask\nlocal FLAG_READ, FLAG_WRITE, FLAG_EXEC = 1, 2, 4\nlocal permissions = bit32.bor(FLAG_READ, FLAG_WRITE)\nprint(permissions) --> 3\n\n-- Any number of arguments are combined\nprint(bit32.bor(1, 2, 4, 8)) --> 15"
   },
   "@luau/global/bit32.btest/param/0": {
-    "documentation": ""
+    "documentation": "The numbers to test with bitwise AND."
   },
   "@luau/global/bit32.btest/return/0": {
-    "documentation": ""
+    "documentation": "True if the bitwise AND of all operands is non-zero, false otherwise."
   },
   "@luau/global/bit32.btest": {
     "documentation": "Returns a boolean describing whether the bitwise and of its operands is different from zero.",
@@ -1081,13 +1081,13 @@
       "@luau/global/bit32.btest/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "local flags = 0x5 -- bits 0 and 2 are set\nprint(bit32.btest(flags, 1)) --> true (bit 0 is set)\nprint(bit32.btest(flags, 2)) --> false (bit 1 is not set)\nprint(bit32.btest(flags, 4)) --> true (bit 2 is set)\n\n-- All values are ANDed together before the zero-test\nprint(bit32.btest(0xFF, 0x0F, 0x03)) --> true (0xFF & 0x0F & 0x03 == 0x03)\nprint(bit32.btest(0xF0, 0x0F)) --> false"
   },
   "@luau/global/bit32.bxor/param/0": {
-    "documentation": ""
+    "documentation": "The numbers to combine with bitwise XOR."
   },
   "@luau/global/bit32.bxor/return/0": {
-    "documentation": ""
+    "documentation": "The bitwise XOR of all provided numbers."
   },
   "@luau/global/bit32.bxor": {
     "documentation": "Returns the bitwise XOR of all provided numbers.",
@@ -1101,13 +1101,13 @@
       "@luau/global/bit32.bxor/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.bxor(0xFF, 0x0F)) --> 240\n\n-- XOR with the same value twice restores the original\nlocal value, key = 0x1234, 0xABCD\nlocal scrambled = bit32.bxor(value, key)\nprint(bit32.bxor(scrambled, key) == value) --> true\n\n-- Any number of arguments are combined\nprint(bit32.bxor(1, 3, 7)) --> 5"
   },
   "@luau/global/bit32.byteswap/param/0": {
-    "documentation": ""
+    "documentation": "The number whose bytes to swap."
   },
   "@luau/global/bit32.byteswap/return/0": {
-    "documentation": ""
+    "documentation": "The number with its byte order reversed."
   },
   "@luau/global/bit32.byteswap": {
     "documentation": "Returns the given number with the order of the bytes swapped.",
@@ -1121,13 +1121,13 @@
       "@luau/global/bit32.byteswap/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.byteswap(0xAABBCCDD) == 0xDDCCBBAA) --> true\nprint(bit32.byteswap(0x00000001) == 0x01000000) --> true\n\n-- Swapping twice restores the original value\nprint(bit32.byteswap(bit32.byteswap(0x12345678)) == 0x12345678) --> true"
   },
   "@luau/global/bit32.countlz/param/0": {
-    "documentation": ""
+    "documentation": "The number to count leading zeros in."
   },
   "@luau/global/bit32.countlz/return/0": {
-    "documentation": ""
+    "documentation": "The count of consecutive zero bits from the most significant bit, or 32 if <code>n</code> is zero."
   },
   "@luau/global/bit32.countlz": {
     "documentation": "Returns the number of consecutive zero bits in the 32-bit representation of the provided number starting from the left-most (most significant) bit.",
@@ -1141,13 +1141,13 @@
       "@luau/global/bit32.countlz/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.countlz(0)) --> 32\nprint(bit32.countlz(1)) --> 31\nprint(bit32.countlz(0x80000000)) --> 0\n\n-- Index of the highest set bit\nlocal n = 1000\nprint(31 - bit32.countlz(n)) --> 9"
   },
   "@luau/global/bit32.countrz/param/0": {
-    "documentation": ""
+    "documentation": "The number to count trailing zeros in."
   },
   "@luau/global/bit32.countrz/return/0": {
-    "documentation": ""
+    "documentation": "The count of consecutive zero bits from the least significant bit, or 32 if <code>n</code> is zero."
   },
   "@luau/global/bit32.countrz": {
     "documentation": "Returns the number of consecutive zero bits in the 32-bit representation of the provided number starting from the right-most (least significant) bit.",
@@ -1161,19 +1161,19 @@
       "@luau/global/bit32.countrz/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.countrz(0)) --> 32\nprint(bit32.countrz(1)) --> 0\nprint(bit32.countrz(0x80000000)) --> 31\n\n-- A power of two shifted left by n has n trailing zeros\nprint(bit32.countrz(bit32.lshift(1, 12))) --> 12"
   },
   "@luau/global/bit32.extract/param/0": {
-    "documentation": ""
+    "documentation": "The number to extract bits from."
   },
   "@luau/global/bit32.extract/param/1": {
-    "documentation": ""
+    "documentation": "The zero-based position of the least significant bit to extract."
   },
   "@luau/global/bit32.extract/param/2": {
-    "documentation": ""
+    "documentation": "The number of bits to extract."
   },
   "@luau/global/bit32.extract/return/0": {
-    "documentation": ""
+    "documentation": "The unsigned number formed by the extracted bit range."
   },
   "@luau/global/bit32.extract": {
     "documentation": "Extract a range of bits from a number and return them as an unsigned number.",
@@ -1198,19 +1198,19 @@
     "code_sample": ""
   },
   "@luau/global/bit32.replace/param/0": {
-    "documentation": ""
+    "documentation": "The number in which to replace bits."
   },
   "@luau/global/bit32.replace/param/1": {
-    "documentation": ""
+    "documentation": "The replacement value to insert into the bit range."
   },
   "@luau/global/bit32.replace/param/2": {
-    "documentation": ""
+    "documentation": "The zero-based position of the least significant bit to replace."
   },
   "@luau/global/bit32.replace/param/3": {
-    "documentation": ""
+    "documentation": "The number of bits to replace."
   },
   "@luau/global/bit32.replace/return/0": {
-    "documentation": ""
+    "documentation": "A copy of <code>n</code> with the specified bit range replaced by <code>v</code>."
   },
   "@luau/global/bit32.replace": {
     "documentation": "Return a copy of a number with a range of bits replaced by a given value.",
@@ -1236,16 +1236,16 @@
       "@luau/global/bit32.replace/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "local n = 0x12345678\nprint(bit32.replace(n, 0xAB, 8, 8) == 0x1234AB78) --> true\n\n-- width defaults to 1\nprint(bit32.replace(0, 1, 3)) --> 8\n\n-- The original number is not modified\nprint(n == 0x12345678) --> true\n\n-- Replacing then extracting returns the inserted value\nprint(bit32.extract(bit32.replace(n, 0x5, 12, 4), 12, 4)) --> 5"
   },
   "@luau/global/bit32.lrotate/param/0": {
-    "documentation": ""
+    "documentation": "The number whose bits to rotate."
   },
   "@luau/global/bit32.lrotate/param/1": {
-    "documentation": ""
+    "documentation": "The number of bit positions to rotate left."
   },
   "@luau/global/bit32.lrotate/return/0": {
-    "documentation": ""
+    "documentation": "The result of rotating <code>x</code> left by <code>disp</code> bits."
   },
   "@luau/global/bit32.lrotate": {
     "documentation": "Returns a number after its bits have been rotated to the left by a given number of times.",
@@ -1263,16 +1263,16 @@
       "@luau/global/bit32.lrotate/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "-- Bits shifted off the left re-enter on the right\nprint(bit32.lrotate(0x80000001, 1) == 0x00000003) --> true\n\n-- Displacements wrap around modulo 32\nlocal x, disp = 0xF0, 35\nprint(bit32.lrotate(x, disp) == bit32.lrotate(x, disp % 32)) --> true\n\n-- Negative displacements rotate to the right\nprint(bit32.lrotate(1, -1) == 0x80000000) --> true"
   },
   "@luau/global/bit32.lshift/param/0": {
-    "documentation": ""
+    "documentation": "The number whose bits to shift."
   },
   "@luau/global/bit32.lshift/param/1": {
-    "documentation": ""
+    "documentation": "The number of bit positions to shift left."
   },
   "@luau/global/bit32.lshift/return/0": {
-    "documentation": ""
+    "documentation": "The result of logically shifting <code>x</code> left by <code>disp</code> bits."
   },
   "@luau/global/bit32.lshift": {
     "documentation": "Returns a number whose bits have been logically shifted to the left by a given displacement.",
@@ -1290,16 +1290,16 @@
       "@luau/global/bit32.lshift/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.lshift(1, 4)) --> 16\n\n-- Bits shifted past bit 31 are discarded\nprint(bit32.lshift(0xFFFFFFFF, 4) == 0xFFFFFFF0) --> true\n\n-- Large displacements shift every bit out\nprint(bit32.lshift(1, 32)) --> 0\n\n-- Negative displacements shift right\nprint(bit32.lshift(0x100, -4)) --> 16\n\nlocal b, disp = 0xF0, 3\nprint(bit32.lshift(b, disp) == (b * 2^disp) % 2^32) --> true"
   },
   "@luau/global/bit32.rrotate/param/0": {
-    "documentation": ""
+    "documentation": "The number whose bits to rotate."
   },
   "@luau/global/bit32.rrotate/param/1": {
-    "documentation": ""
+    "documentation": "The number of bit positions to rotate right."
   },
   "@luau/global/bit32.rrotate/return/0": {
-    "documentation": ""
+    "documentation": "The result of rotating <code>x</code> right by <code>disp</code> bits."
   },
   "@luau/global/bit32.rrotate": {
     "documentation": "Returns a number after its bits have been rotated to the right by a given number of times.",
@@ -1317,16 +1317,16 @@
       "@luau/global/bit32.rrotate/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "-- Bits shifted off the right re-enter on the left\nprint(bit32.rrotate(1, 1) == 0x80000000) --> true\n\n-- Displacements wrap around modulo 32\nlocal x, disp = 0xF0, 35\nprint(bit32.rrotate(x, disp) == bit32.rrotate(x, disp % 32)) --> true\n\n-- Negative displacements rotate to the left\nprint(bit32.rrotate(0x80000001, -1) == 0x00000003) --> true"
   },
   "@luau/global/bit32.rshift/param/0": {
-    "documentation": ""
+    "documentation": "The number whose bits to shift."
   },
   "@luau/global/bit32.rshift/param/1": {
-    "documentation": ""
+    "documentation": "The number of bit positions to shift right."
   },
   "@luau/global/bit32.rshift/return/0": {
-    "documentation": ""
+    "documentation": "The result of logically shifting <code>x</code> right by <code>disp</code> bits."
   },
   "@luau/global/bit32.rshift": {
     "documentation": "Returns a number whose bits have been logically shifted to the right by a given displacement.",
@@ -1344,7 +1344,7 @@
       "@luau/global/bit32.rshift/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#bit32-library",
-    "code_sample": ""
+    "code_sample": "print(bit32.rshift(0x100, 4)) --> 16\n\n-- Unlike arshift, the sign bit is not copied\nprint(bit32.rshift(0x80000000, 4) == 0x08000000) --> true\n\n-- Large displacements shift every bit out\nprint(bit32.rshift(0xFFFFFFFF, 32)) --> 0\n\n-- Negative displacements shift left\nprint(bit32.rshift(1, -3)) --> 8\n\nlocal b, disp = 0xF00, 3\nprint(bit32.rshift(b, disp) == (b % 2^32 / 2^disp) // 1) --> true"
   },
   "@luau/global/buffer": {
     "documentation": "A library of buffer functions.",
@@ -1361,6 +1361,8 @@
       "readi32": "@luau/global/buffer.readi32",
       "readu32": "@luau/global/buffer.readu32",
       "readf32": "@luau/global/buffer.readf32",
+      "readvectorf32x2": "@luau/global/buffer.readvectorf32x2",
+      "readvectorf32x3": "@luau/global/buffer.readvectorf32x3",
       "readf64": "@luau/global/buffer.readf64",
       "writebits": "@luau/global/buffer.writebits",
       "writei8": "@luau/global/buffer.writei8",
@@ -1370,6 +1372,8 @@
       "writei32": "@luau/global/buffer.writei32",
       "writeu32": "@luau/global/buffer.writeu32",
       "writef32": "@luau/global/buffer.writef32",
+      "writevectorf32x2": "@luau/global/buffer.writevectorf32x2",
+      "writevectorf32x3": "@luau/global/buffer.writevectorf32x3",
       "writef64": "@luau/global/buffer.writef64",
       "readstring": "@luau/global/buffer.readstring",
       "writestring": "@luau/global/buffer.writestring",
@@ -1380,10 +1384,10 @@
     "code_sample": ""
   },
   "@luau/global/buffer.create/param/0": {
-    "documentation": "Size of the buffer in bytes. Must be a positive integer."
+    "documentation": "Size of the buffer in bytes. Must be a non-negative integer."
   },
   "@luau/global/buffer.create/return/0": {
-    "documentation": ""
+    "documentation": "A new buffer of the requested size with all bytes initialized to zero."
   },
   "@luau/global/buffer.create": {
     "documentation": "Creates a buffer.",
@@ -1400,10 +1404,10 @@
     "code_sample": ""
   },
   "@luau/global/buffer.fromstring/param/0": {
-    "documentation": ""
+    "documentation": "The string whose bytes initialize the new buffer."
   },
   "@luau/global/buffer.fromstring/return/0": {
-    "documentation": ""
+    "documentation": "A new buffer containing a copy of the string's bytes."
   },
   "@luau/global/buffer.fromstring": {
     "documentation": "Creates a buffer from a string.",
@@ -1417,13 +1421,13 @@
       "@luau/global/buffer.fromstring/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local greeting = buffer.fromstring(\"Hello\")\nprint(buffer.len(greeting)) --> 5\nprint(buffer.readu8(greeting, 0)) --> 72"
   },
   "@luau/global/buffer.tostring/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to convert."
   },
   "@luau/global/buffer.tostring/return/0": {
-    "documentation": ""
+    "documentation": "A string containing all bytes from the buffer."
   },
   "@luau/global/buffer.tostring": {
     "documentation": "Converts a buffer to a string.",
@@ -1437,13 +1441,13 @@
       "@luau/global/buffer.tostring/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(3)\nbuffer.writeu8(data, 0, 82)\nbuffer.writeu8(data, 1, 66)\nbuffer.writeu8(data, 2, 88)\nprint(buffer.tostring(data)) --> RBX"
   },
   "@luau/global/buffer.len/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to get the size of."
   },
   "@luau/global/buffer.len/return/0": {
-    "documentation": ""
+    "documentation": "The size of the buffer in bytes."
   },
   "@luau/global/buffer.len": {
     "documentation": "Returns the size of the buffer in bytes.",
@@ -1457,10 +1461,10 @@
       "@luau/global/buffer.len/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local header = buffer.create(12)\nprint(buffer.len(header)) --> 12\nprint(buffer.len(buffer.fromstring(\"abc\"))) --> 3"
   },
   "@luau/global/buffer.readbits/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readbits/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1469,7 +1473,7 @@
     "documentation": "Integer bit count to read. Error is thrown if this value is not in range of <code>0</code> to <code>32</code>, inclusive."
   },
   "@luau/global/buffer.readbits/return/0": {
-    "documentation": ""
+    "documentation": "The unsigned integer value read from the specified bits."
   },
   "@luau/global/buffer.readbits": {
     "documentation": "Reads a range of bits into an unsigned integer from the buffer based on a specific <code>bitCount</code> integer from <code>0</code> to <code>32</code>, inclusive.",
@@ -1491,16 +1495,16 @@
       "@luau/global/buffer.readbits/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local flags = buffer.create(4)\nbuffer.writeu8(flags, 0, 0b10110100)\n\nprint(buffer.readbits(flags, 0, 8) == buffer.readu8(flags, 0)) --> true\nprint(buffer.readbits(flags, 2, 3)) --> 5\nprint(buffer.readbits(flags, 0, 0)) --> 0"
   },
   "@luau/global/buffer.readi8/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readi8/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readi8/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 8-bit signed integer at the given offset."
   },
   "@luau/global/buffer.readi8": {
     "documentation": "Reads an 8-bit signed integer from the buffer.",
@@ -1518,16 +1522,16 @@
       "@luau/global/buffer.readi8/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(2)\nbuffer.writeu8(data, 0, 255)\nbuffer.writeu8(data, 1, 100)\nprint(buffer.readi8(data, 0)) --> -1\nprint(buffer.readi8(data, 1)) --> 100"
   },
   "@luau/global/buffer.readu8/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readu8/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readu8/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 8-bit unsigned integer at the given offset."
   },
   "@luau/global/buffer.readu8": {
     "documentation": "Reads an 8-bit unsigned integer from the buffer.",
@@ -1545,16 +1549,16 @@
       "@luau/global/buffer.readu8/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(1)\nbuffer.writei8(data, 0, -1)\nprint(buffer.readu8(data, 0)) --> 255"
   },
   "@luau/global/buffer.readi16/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readi16/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readi16/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 16-bit signed integer at the given offset."
   },
   "@luau/global/buffer.readi16": {
     "documentation": "Reads a 16-bit signed integer from the buffer.",
@@ -1572,16 +1576,16 @@
       "@luau/global/buffer.readi16/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(2)\nbuffer.writeu8(data, 0, 0xFE)\nbuffer.writeu8(data, 1, 0xFF)\nprint(buffer.readi16(data, 0)) --> -2"
   },
   "@luau/global/buffer.readu16/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readu16/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readu16/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 16-bit unsigned integer at the given offset."
   },
   "@luau/global/buffer.readu16": {
     "documentation": "Reads a 16-bit unsigned integer from the buffer.",
@@ -1599,16 +1603,16 @@
       "@luau/global/buffer.readu16/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(2)\nbuffer.writeu8(data, 0, 0x01)\nbuffer.writeu8(data, 1, 0x02)\nprint(buffer.readu16(data, 0)) --> 513"
   },
   "@luau/global/buffer.readi32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readi32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readi32/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 32-bit signed integer at the given offset."
   },
   "@luau/global/buffer.readi32": {
     "documentation": "Reads a 32-bit signed integer from the buffer.",
@@ -1626,16 +1630,16 @@
       "@luau/global/buffer.readi32/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(4)\nbuffer.writeu32(data, 0, 4294967293)\nprint(buffer.readi32(data, 0)) --> -3"
   },
   "@luau/global/buffer.readu32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readu32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readu32/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 32-bit unsigned integer at the given offset."
   },
   "@luau/global/buffer.readu32": {
     "documentation": "Reads a 32-bit unsigned integer from the buffer.",
@@ -1653,16 +1657,16 @@
       "@luau/global/buffer.readu32/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(4)\nbuffer.writei32(data, 0, -3)\nprint(buffer.readu32(data, 0)) --> 4294967293\n\nprint(pcall(buffer.readu32, data, 2)) --> false buffer access out of bounds"
   },
   "@luau/global/buffer.readf32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readf32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readf32/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 32-bit floating-point number at the given offset."
   },
   "@luau/global/buffer.readf32": {
     "documentation": "Reads a 32-bit floating-point value from the buffer.",
@@ -1680,16 +1684,70 @@
       "@luau/global/buffer.readf32/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(4)\nbuffer.writef32(data, 0, 1.5)\nprint(buffer.readf32(data, 0)) --> 1.5\n\nbuffer.writef32(data, 0, 0.1)\nprint(buffer.readf32(data, 0) == 0.1) --> false"
+  },
+  "@luau/global/buffer.readvectorf32x2/param/0": {
+    "documentation": "The buffer to read from."
+  },
+  "@luau/global/buffer.readvectorf32x2/param/1": {
+    "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
+  },
+  "@luau/global/buffer.readvectorf32x2/return/0": {
+    "documentation": "A vector containing the two values read from the buffer. The third component is zero."
+  },
+  "@luau/global/buffer.readvectorf32x2": {
+    "documentation": "Reads two 32-bit floating-point values from the buffer into a vector.",
+    "params": [
+      {
+        "name": "b",
+        "documentation": "@luau/global/buffer.readvectorf32x2/param/0"
+      },
+      {
+        "name": "offset",
+        "documentation": "@luau/global/buffer.readvectorf32x2/param/1"
+      }
+    ],
+    "returns": [
+      "@luau/global/buffer.readvectorf32x2/return/0"
+    ],
+    "learn_more_link": "https://luau.org/library/#buffer-library",
+    "code_sample": "local data = buffer.create(8)\nbuffer.writef32(data, 0, 1.5)\nbuffer.writef32(data, 4, -2)\n\nlocal result = buffer.readvectorf32x2(data, 0)\nprint(result.X, result.Y, result.Z) --> 1.5 -2 0"
+  },
+  "@luau/global/buffer.readvectorf32x3/param/0": {
+    "documentation": "The buffer to read from."
+  },
+  "@luau/global/buffer.readvectorf32x3/param/1": {
+    "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
+  },
+  "@luau/global/buffer.readvectorf32x3/return/0": {
+    "documentation": "A vector containing the three values read from the buffer."
+  },
+  "@luau/global/buffer.readvectorf32x3": {
+    "documentation": "Reads three 32-bit floating-point values from the buffer into a vector.",
+    "params": [
+      {
+        "name": "b",
+        "documentation": "@luau/global/buffer.readvectorf32x3/param/0"
+      },
+      {
+        "name": "offset",
+        "documentation": "@luau/global/buffer.readvectorf32x3/param/1"
+      }
+    ],
+    "returns": [
+      "@luau/global/buffer.readvectorf32x3/return/0"
+    ],
+    "learn_more_link": "https://luau.org/library/#buffer-library",
+    "code_sample": "local data = buffer.create(12)\nbuffer.writef32(data, 0, 1)\nbuffer.writef32(data, 4, 2)\nbuffer.writef32(data, 8, 3)\n\nlocal result = buffer.readvectorf32x3(data, 0)\nprint(result.X, result.Y, result.Z) --> 1 2 3"
   },
   "@luau/global/buffer.readf64/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readf64/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
   },
   "@luau/global/buffer.readf64/return/0": {
-    "documentation": ""
+    "documentation": "The value of the 64-bit floating-point number at the given offset."
   },
   "@luau/global/buffer.readf64": {
     "documentation": "Reads a 64-bit floating-point value from the buffer.",
@@ -1707,10 +1765,10 @@
       "@luau/global/buffer.readf64/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(8)\nbuffer.writef64(data, 0, 0.1)\nprint(buffer.readf64(data, 0) == 0.1) --> true"
   },
   "@luau/global/buffer.writebits/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writebits/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1743,10 +1801,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local packed = buffer.create(2)\nbuffer.writebits(packed, 0, 3, 5) -- 0b101\nbuffer.writebits(packed, 3, 5, 17) -- 0b10001\nprint(buffer.readbits(packed, 0, 3)) --> 5\nprint(buffer.readbits(packed, 3, 5)) --> 17\n\nbuffer.writebits(packed, 8, 4, 0xFF)\nprint(buffer.readbits(packed, 8, 8)) --> 15"
   },
   "@luau/global/buffer.writei8/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writei8/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1772,10 +1830,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(1)\nbuffer.writei8(data, 0, -128)\nprint(buffer.readi8(data, 0)) --> -128\nprint(buffer.readu8(data, 0)) --> 128"
   },
   "@luau/global/buffer.writeu8/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writeu8/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1801,10 +1859,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(3)\nfor index = 0, 2 do\n\tbuffer.writeu8(data, index, 100 + index)\nend\nprint(buffer.readu8(data, 2)) --> 102"
   },
   "@luau/global/buffer.writei16/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writei16/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1830,10 +1888,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(2)\nbuffer.writei16(data, 0, -2)\nprint(buffer.readi16(data, 0)) --> -2\nprint(buffer.readu8(data, 0), buffer.readu8(data, 1)) --> 254 255"
   },
   "@luau/global/buffer.writeu16/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writeu16/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1859,10 +1917,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(2)\nbuffer.writeu16(data, 0, 0x0102)\nprint(buffer.readu8(data, 0), buffer.readu8(data, 1)) --> 2 1"
   },
   "@luau/global/buffer.writei32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writei32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1888,10 +1946,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(4)\nbuffer.writei32(data, 0, -2147483648)\nprint(buffer.readi32(data, 0)) --> -2147483648\nprint(buffer.readu32(data, 0)) --> 2147483648"
   },
   "@luau/global/buffer.writeu32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writeu32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1917,10 +1975,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(8)\nbuffer.writeu32(data, 0, 4294967295)\nbuffer.writeu32(data, 4, 1)\nprint(buffer.readu32(data, 0)) --> 4294967295\nprint(buffer.readu32(data, 4)) --> 1"
   },
   "@luau/global/buffer.writef32/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writef32/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1946,10 +2004,68 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
+    "code_sample": "local data = buffer.create(4)\nbuffer.writef32(data, 0, -2.25)\nprint(buffer.readf32(data, 0)) --> -2.25"
+  },
+  "@luau/global/buffer.writevectorf32x2/param/0": {
+    "documentation": "The buffer to write to."
+  },
+  "@luau/global/buffer.writevectorf32x2/param/1": {
+    "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
+  },
+  "@luau/global/buffer.writevectorf32x2/param/2": {
+    "documentation": "The vector whose <code>X</code> and <code>Y</code> components are written to the buffer."
+  },
+  "@luau/global/buffer.writevectorf32x2": {
+    "documentation": "Writes two vector components as 32-bit floating-point values to the buffer.",
+    "params": [
+      {
+        "name": "b",
+        "documentation": "@luau/global/buffer.writevectorf32x2/param/0"
+      },
+      {
+        "name": "offset",
+        "documentation": "@luau/global/buffer.writevectorf32x2/param/1"
+      },
+      {
+        "name": "value",
+        "documentation": "@luau/global/buffer.writevectorf32x2/param/2"
+      }
+    ],
+    "returns": [],
+    "learn_more_link": "https://luau.org/library/#buffer-library",
+    "code_sample": "local data = buffer.create(12)\nbuffer.writevectorf32x2(data, 0, vector.create(1, 2, 3))\nprint(buffer.readf32(data, 0), buffer.readf32(data, 4)) --> 1 2\nprint(buffer.readf32(data, 8)) --> 0"
+  },
+  "@luau/global/buffer.writevectorf32x3/param/0": {
+    "documentation": "The buffer to write to."
+  },
+  "@luau/global/buffer.writevectorf32x3/param/1": {
+    "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
+  },
+  "@luau/global/buffer.writevectorf32x3/param/2": {
+    "documentation": "The vector whose <code>X</code>, <code>Y</code>, and <code>Z</code> components are written to the buffer."
+  },
+  "@luau/global/buffer.writevectorf32x3": {
+    "documentation": "Writes three vector components as 32-bit floating-point values to the buffer.",
+    "params": [
+      {
+        "name": "b",
+        "documentation": "@luau/global/buffer.writevectorf32x3/param/0"
+      },
+      {
+        "name": "offset",
+        "documentation": "@luau/global/buffer.writevectorf32x3/param/1"
+      },
+      {
+        "name": "value",
+        "documentation": "@luau/global/buffer.writevectorf32x3/param/2"
+      }
+    ],
+    "returns": [],
+    "learn_more_link": "https://luau.org/library/#buffer-library",
     "code_sample": ""
   },
   "@luau/global/buffer.writef64/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writef64/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1975,10 +2091,10 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(16)\nbuffer.writef64(data, 0, math.pi)\nbuffer.writef64(data, 8, -0.5)\nprint(buffer.readf64(data, 0) == math.pi) --> true\nprint(buffer.readf64(data, 8)) --> -0.5"
   },
   "@luau/global/buffer.readstring/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to read from."
   },
   "@luau/global/buffer.readstring/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -1987,7 +2103,7 @@
     "documentation": "Length to read."
   },
   "@luau/global/buffer.readstring/return/0": {
-    "documentation": ""
+    "documentation": "A string of length <code>count</code> read from the buffer at the specified offset."
   },
   "@luau/global/buffer.readstring": {
     "documentation": "Reads a string from the buffer.",
@@ -2009,10 +2125,10 @@
       "@luau/global/buffer.readstring/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.fromstring(\"Hello, world\")\nprint(buffer.readstring(data, 7, 5)) --> world\nprint(buffer.readstring(data, 0, 5)) --> Hello"
   },
   "@luau/global/buffer.writestring/param/0": {
-    "documentation": ""
+    "documentation": "The buffer to write to."
   },
   "@luau/global/buffer.writestring/param/1": {
     "documentation": "Offset from the beginning of the buffer memory, starting from <code>0</code>."
@@ -2088,7 +2204,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local source = buffer.fromstring(\"abcdef\")\nlocal target = buffer.create(6)\nbuffer.copy(target, 0, source, 2, 3)\nprint(buffer.readstring(target, 0, 3)) --> cde\n\nlocal overlap = buffer.fromstring(\"abcdef\")\nbuffer.copy(overlap, 2, overlap, 0, 4)\nprint(buffer.tostring(overlap)) --> ababcd"
   },
   "@luau/global/buffer.fill/param/0": {
     "documentation": "Buffer to write the data into."
@@ -2124,7 +2240,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#buffer-library",
-    "code_sample": ""
+    "code_sample": "local data = buffer.create(6)\nbuffer.fill(data, 0, 0xFF, 2)\nprint(buffer.readu8(data, 1), buffer.readu8(data, 2)) --> 255 0\n\nbuffer.fill(data, 2, 7)\nprint(buffer.readu8(data, 5)) --> 7"
   },
   "@luau/global/os": {
     "documentation": "This library provides functions related to time and date.",
@@ -2138,7 +2254,7 @@
     "code_sample": ""
   },
   "@luau/global/os.clock/return/0": {
-    "documentation": ""
+    "documentation": "The elapsed time in seconds since an arbitrary point, with sub-microsecond precision."
   },
   "@luau/global/os.clock": {
     "documentation": "Returns elapsed time in seconds since an arbitrary baseline with sub-microsecond precision.",
@@ -2150,13 +2266,13 @@
     "code_sample": ""
   },
   "@luau/global/os.date/param/0": {
-    "documentation": "Must be either <code>\"*t\"</code> or <code>\"!*t\"</code>."
+    "documentation": "A format string using the specifiers below, or <code>\"*t\"</code> or <code>\"!*t\"</code> to get a dictionary of date and time components."
   },
   "@luau/global/os.date/param/1": {
-    "documentation": "The time value to format."
+    "documentation": "The time value to format. Defaults to the current time."
   },
   "@luau/global/os.date/return/0": {
-    "documentation": ""
+    "documentation": "A dictionary containing date and time components when the format string is <code>\"*t\"</code> or <code>\"!*t\"</code>."
   },
   "@luau/global/os.date": {
     "documentation": "Formats the given string with date/time information based on the given time.",
@@ -2174,16 +2290,16 @@
       "@luau/global/os.date/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#os-library",
-    "code_sample": ""
+    "code_sample": "-- 1707747275 is Monday, February 12th, 2024 at 14:14:35 UTC.\nlocal timestamp = 1707747275\n\nprint(os.date(\"!%Y-%m-%d %H:%M:%S\", timestamp)) --> 2024-02-12 14:14:35\nprint(os.date(\"!%A, %B %d\", timestamp)) --> Monday, February 12\n\n-- \"!*t\" returns the UTC components as a dictionary.\nlocal parts = os.date(\"!*t\", timestamp)\nprint(parts.year, parts.month, parts.day) --> 2024\t2\t12\nprint(parts.hour, parts.min, parts.sec) --> 14\t14\t35\nprint(parts.wday, parts.yday) --> 2\t43\n\n-- The hour runs from 0 to 23 and the second is the second of the minute\nlocal midnight = os.date(\"!*t\", 0)\nprint(midnight.hour, midnight.min, midnight.sec) --> 0\t0\t0\nlocal lastSecond = os.date(\"!*t\", 86399)\nprint(lastSecond.hour, lastSecond.min, lastSecond.sec) --> 23\t59\t59\n\n-- Without a time, os.date formats the current time\nprint(type(os.date(\"!%Y\"))) --> string"
   },
   "@luau/global/os.difftime/param/0": {
-    "documentation": ""
+    "documentation": "The later time value, as returned by <code>os.time()</code>."
   },
   "@luau/global/os.difftime/param/1": {
-    "documentation": ""
+    "documentation": "The earlier time value, as returned by <code>os.time()</code>."
   },
   "@luau/global/os.difftime/return/0": {
-    "documentation": ""
+    "documentation": "The number of seconds from <code>t1</code> to <code>t2</code> (computed as <code>t2 - t1</code>)."
   },
   "@luau/global/os.difftime": {
     "documentation": "Returns the number of seconds from one time to another.",
@@ -2207,7 +2323,7 @@
     "documentation": "A dictionary table describing a specific time, similar to that returned by <code>os.date()</code>. If not provided, uses the current UTC time."
   },
   "@luau/global/os.time/return/0": {
-    "documentation": ""
+    "documentation": "The number of seconds since the Unix epoch (1 January 1970, 00:00:00 UTC)."
   },
   "@luau/global/os.time": {
     "documentation": "Returns how many seconds have passed since the Unix epoch (1 January 1970, 00:00:00) under current UTC time.",
@@ -2248,7 +2364,7 @@
     "documentation": "The first line of the returned string."
   },
   "@luau/global/debug.traceback/overload/(string?, number?) -> string/param/1": {
-    "documentation": "The number of calls \"up\" the call stack to return."
+    "documentation": "The frame to start the traceback at. The traceback lists that frame and every caller above it."
   },
   "@luau/global/debug.traceback/overload/(string?, number?) -> string/return/0": {
     "documentation": "Traceback of the current function call stack."
@@ -2269,7 +2385,7 @@
       "@luau/global/debug.traceback/overload/(string?, number?) -> string/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function fnA()\n\t-- The message becomes the first line of the traceback\n\tlocal trace = debug.traceback(\"Specific moment during fnA()\")\n\tprint(string.match(trace, \"^[^\\n]*\")) --> Specific moment during fnA()\n\tprint(string.find(trace, \"fnA\", 1, true) ~= nil) --> true\n\n\t-- A higher level starts further up the call stack, skipping fnA itself\n\tlocal callerTrace = debug.traceback(\"From the caller\", 2)\n\tprint(string.find(callerTrace, \"fnA\", 1, true) == nil) --> true\nend\n\nlocal function fnB()\n\tfnA()\nend\n\n-- Call function fnB() to begin traceback\nfnB()\n\n-- The format may change at any time, so use debug.info for structured data"
   },
   "@luau/global/debug.traceback/overload/(thread, string?, number?) -> string/param/0": {
     "documentation": "A thread as returned by <code>coroutine.create()</code>."
@@ -2278,7 +2394,7 @@
     "documentation": "The first line of the returned string."
   },
   "@luau/global/debug.traceback/overload/(thread, string?, number?) -> string/param/2": {
-    "documentation": "The number of calls \"up\" the call stack to return."
+    "documentation": "The frame to start the traceback at. The traceback lists that frame and every caller above it."
   },
   "@luau/global/debug.traceback/overload/(thread, string?, number?) -> string/return/0": {
     "documentation": "Traceback of the current function call stack."
@@ -2303,7 +2419,7 @@
       "@luau/global/debug.traceback/overload/(thread, string?, number?) -> string/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function waitForInput()\n\tcoroutine.yield()\nend\n\nlocal worker = coroutine.create(function()\n\twaitForInput()\nend)\ncoroutine.resume(worker)\n\nlocal trace = debug.traceback(worker, \"Worker is stuck here\")\nprint(string.match(trace, \"^[^\\n]*\")) --> Worker is stuck here\nprint(#trace > #\"Worker is stuck here\") --> true"
   },
   "@luau/global/debug.info": {
     "overloads": {
@@ -2313,16 +2429,16 @@
     }
   },
   "@luau/global/debug.info/overload/(number, string) -> Tuple/param/0": {
-    "documentation": "Determines at what level of the call stack the information returned should describe. A value of <code>1</code> represents the function which is calling <code>debug.info()</code>, a value of <code>2</code> represents the function that called that function, and so on."
+    "documentation": "Determines at what level of the call stack the information returned should describe. A value of <code>1</code> represents the function which is calling <code>debug.info()</code>, a value of <code>2</code> represents the function that called that function, and so on. A value of <code>0</code> represents <code>debug.info()</code> itself."
   },
   "@luau/global/debug.info/overload/(number, string) -> Tuple/param/1": {
     "documentation": "A string that describes what the returned information should represent. It must only contain 0 or 1 instances of the characters <code>slnaf</code>, each representing a piece of information: <ul> <li><code>s</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The function source identifier,   equal to the full name of the script the function is defined in.</li> <li><code>l</code> (<a href=\"/luau/numbers.md\">number</a>) \u2014 The line number of the function   call represented by <code>level</code>.</li> <li><code>n</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The name of the function; may be   <code>nil</code> for anonymous functions and C functions without an assigned   debug name.</li> <li><code>a</code> (<a href=\"/luau/numbers.md\">number</a>, <a href=\"/luau/booleans.md\">boolean</a>) \u2014   Arity of the function, which refers to the parameter count and   whether the function is variadic.</li> <li><code>f</code> (<a href=\"/luau/functions.md\">function</a>) \u2014 The function which was   inspected.</li> </ul>"
   },
   "@luau/global/debug.info/overload/(number, string) -> Tuple/return/0": {
-    "documentation": ""
+    "documentation": "One value per character in <code>options</code>, in the order they appear: source identifier (<code>s</code>), line number (<code>l</code>), function name (<code>n</code>), parameter count and whether variadic (<code>a</code>), or the function itself (<code>f</code>)."
   },
   "@luau/global/debug.info/overload/(number, string) -> Tuple": {
-    "documentation": "Traverses the entire stack of current thread and returns a string containing the call stack of target level details.",
+    "documentation": "Returns information about the function at the given level of the current thread's call stack.",
     "params": [
       {
         "name": "level",
@@ -2337,7 +2453,7 @@
       "@luau/global/debug.info/overload/(number, string) -> Tuple/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function fnA()\n\t-- Level 1 is fnA itself; level 2 is the function that called it\n\tfor _, level in {1, 2} do\n\t\tprint(level, debug.info(level, \"l\")) --> 1 9 / 2 15\n\tend\n\tprint(debug.info(1, \"n\")) --> fnA\nend\n\nlocal function fnB()\n\tfnA()\nend\n\nfnB()\n\n-- Unlike debug.traceback, the shape of the returned values is guaranteed\nlocal line = debug.info(1, \"l\")\nprint(line) --> 21"
   },
   "@luau/global/debug.info/overload/(function, string) -> Tuple/param/0": {
     "documentation": "The function of the call stack which the information returned should describe."
@@ -2346,10 +2462,10 @@
     "documentation": "A string that describes what the returned information should represent. It must only contain 0 or 1 instances of the characters <code>slnaf</code>, each representing a piece of information: <ul> <li><code>s</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The function source identifier,   equal to the full name of the script the function is defined in.</li> <li><code>l</code> (<a href=\"/luau/numbers.md\">number</a>) \u2014 The line that <code>function</code> is   defined on.</li> <li><code>n</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The name of the function; may be   <code>nil</code> for anonymous functions and C functions without an assigned   debug name.</li> <li><code>a</code> (<a href=\"/luau/numbers.md\">number</a>, <a href=\"/luau/booleans.md\">boolean</a>) \u2014   Arity of the function, which refers to the parameter count and   whether the function is variadic.</li> <li><code>f</code> (<a href=\"/luau/functions.md\">function</a>) \u2014 The function which was   inspected.</li> </ul>"
   },
   "@luau/global/debug.info/overload/(function, string) -> Tuple/return/0": {
-    "documentation": ""
+    "documentation": "One value per character in <code>options</code>, in the order they appear: source identifier (<code>s</code>), line number (<code>l</code>), function name (<code>n</code>), parameter count and whether variadic (<code>a</code>), or the function itself (<code>f</code>)."
   },
   "@luau/global/debug.info/overload/(function, string) -> Tuple": {
-    "documentation": "Traverses the entire stack of current thread and returns a string containing the call stack of target function details.",
+    "documentation": "Returns information about the given function.",
     "params": [
       {
         "name": "function",
@@ -2364,7 +2480,7 @@
       "@luau/global/debug.info/overload/(function, string) -> Tuple/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function fnA()\n\nend\n\nlocal function fnB(first, second, ...)\n\nend\n\n-- Output line (\"l\"), name (\"n\"), and the function itself (\"f\")\nlocal line, name, fn = debug.info(fnA, \"lnf\")\nprint(line, name, fn == fnA) --> 6 fnA true\n\n-- Arity (\"a\") returns the parameter count and whether the function is variadic\nprint(debug.info(fnB, \"a\")) --> 2 true"
   },
   "@luau/global/debug.info/overload/(thread, number, string) -> Tuple/param/0": {
     "documentation": "A thread as returned by <code>coroutine.create()</code>."
@@ -2376,7 +2492,7 @@
     "documentation": "A string that describes what the returned information should represent. It must only contain 0 or 1 instances of the characters <code>slnaf</code>, each representing a piece of information: <ul> <li><code>s</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The function source identifier,   equal to the full name of the script the function is defined in.</li> <li><code>l</code> (<a href=\"/luau/numbers.md\">number</a>) \u2014 The line number of the function   call represented by <code>level</code>.</li> <li><code>n</code> (<a href=\"/luau/strings.md\">string</a>) \u2014 The name of the function; may be   <code>nil</code> for anonymous functions and C functions without an assigned   debug name.</li> <li><code>a</code> (<a href=\"/luau/numbers.md\">number</a>, <a href=\"/luau/booleans.md\">boolean</a>) \u2014   Arity of the function, which refers to the parameter count and   whether the function is variadic.</li> <li><code>f</code> (<a href=\"/luau/functions.md\">function</a>) \u2014 The function which was   inspected.</li> </ul>"
   },
   "@luau/global/debug.info/overload/(thread, number, string) -> Tuple/return/0": {
-    "documentation": ""
+    "documentation": "One value per character in <code>options</code>, in the order they appear: source identifier (<code>s</code>), line number (<code>l</code>), function name (<code>n</code>), parameter count and whether variadic (<code>a</code>), or the function itself (<code>f</code>)."
   },
   "@luau/global/debug.info/overload/(thread, number, string) -> Tuple": {
     "documentation": "Traverses the entire stack of target thread and returns a string containing the call stack of target level details.",
@@ -2398,10 +2514,10 @@
       "@luau/global/debug.info/overload/(thread, number, string) -> Tuple/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function fetchData()\n\tcoroutine.yield()\nend\n\nlocal worker = coroutine.create(function()\n\tfetchData()\nend)\ncoroutine.resume(worker)\n\n-- Level 1 is the function the coroutine is suspended in\nprint(debug.info(worker, 1, \"l\")) --> 7"
   },
   "@luau/global/debug.profilebegin/param/0": {
-    "documentation": "The text that this <a href=\"../../../studio/microprofiler/index.md\">MicroProfiler</a> label displays."
+    "documentation": "The text that this <a href=\"/performance-optimization/microprofiler/index.md\">MicroProfiler</a> label displays."
   },
   "@luau/global/debug.profilebegin": {
     "documentation": "Starts profiling for a label.",
@@ -2413,14 +2529,14 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local function buildGrid(size)\n\tdebug.profilebegin(\"BuildGrid\")\n\tlocal grid = table.create(size * size, 0)\n\tdebug.profileend()\n\treturn grid\nend\n\nprint(#buildGrid(32)) --> 1024"
   },
   "@luau/global/debug.profileend": {
     "documentation": "Stops profiling for the most recent label that <code>debug.profilebegin()</code> opened.",
     "params": [],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "debug.profilebegin(\"Outer\")\ndebug.profilebegin(\"Inner\")\n-- Work done here is timed under both labels\ndebug.profileend() -- closes \"Inner\"\ndebug.profileend() -- closes \"Outer\""
   },
   "@luau/global/debug.getmemorycategory/return/0": {
     "documentation": "The current thread's active memory category."
@@ -2432,10 +2548,10 @@
       "@luau/global/debug.getmemorycategory/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local category = debug.getmemorycategory()\nprint(type(category)) --> string\n\n-- The category follows the thread, so a new one can differ from this one\nlocal previous = debug.setmemorycategory(\"Pathfinding\")\nprint(debug.getmemorycategory()) --> Pathfinding\ndebug.setmemorycategory(previous)"
   },
   "@luau/global/debug.setmemorycategory/param/0": {
-    "documentation": ""
+    "documentation": "The custom name to assign to the current thread's memory category in the Developer Console."
   },
   "@luau/global/debug.setmemorycategory/return/0": {
     "documentation": "The current thread's previous memory category."
@@ -2459,7 +2575,7 @@
     "params": [],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#debug-library",
-    "code_sample": ""
+    "code_sample": "local automatic = debug.getmemorycategory()\n\ndebug.setmemorycategory(\"Spawning\")\nprint(debug.getmemorycategory()) --> Spawning\n\ndebug.resetmemorycategory()\nprint(debug.getmemorycategory() == automatic) --> true"
   },
   "@luau/global/debug.dumpcodesize": {
     "documentation": "Displays a table of native code size of individual functions and scripts.",
@@ -2505,7 +2621,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local grades = {95, 82, 71, 92, 100, 60}\nprint(grades[4], #grades) --> 92\t6\ntable.clear(grades)\nprint(grades[4], #grades) --> nil\t0\n\n-- Reusing the same table avoids allocating a new one on every pass.\nlocal scratch = {}\nfor round = 1, 3 do\n\ttable.clear(scratch)\n\tfor i = 1, round do\n\t\tscratch[i] = i * 10\n\tend\n\tprint(round, #scratch) --> 1\t1, then 2\t2, then 3\t3\nend"
   },
   "@luau/global/table.clone/param/0": {
     "documentation": "The table to be cloned."
@@ -2525,7 +2641,7 @@
       "@luau/global/table.clone/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local original = {\n\tkey = \"value\",\n\tengine = \"Roblox\",\n\ttags = {\"a\", \"b\"},\n}\n\nlocal clone = table.clone(original)\nclone.key = \"changed\"\nprint(original.key, clone.key) --> value\tchanged\n\n-- The copy is shallow: nested tables are shared between both copies.\nclone.tags[1] = \"z\"\nprint(original.tags[1]) --> z\n\n-- Cloning a frozen table gives back a table that can be modified.\nlocal frozen = table.freeze({1, 2, 3})\nlocal thawed = table.clone(frozen)\nprint(table.isfrozen(thawed)) --> false"
   },
   "@luau/global/table.concat/param/0": {
     "documentation": "The table that will be converted into a string."
@@ -2540,7 +2656,7 @@
     "documentation": "The ending index of the table concatenation."
   },
   "@luau/global/table.concat/return/0": {
-    "documentation": ""
+    "documentation": "The concatenated string of table elements joined by the separator."
   },
   "@luau/global/table.concat": {
     "documentation": "Returns the given range of table elements as a string where each element is separated by the given separator.",
@@ -2566,16 +2682,16 @@
       "@luau/global/table.concat/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local words = {\"alpha\", \"beta\", \"gamma\", \"delta\"}\nprint(table.concat(words)) --> alphabetagammadelta\nprint(table.concat(words, \", \")) --> alpha, beta, gamma, delta\nprint(table.concat(words, \"-\", 2, 3)) --> beta-gamma\n\n-- Numbers are allowed too, but other value types raise an error.\nprint(table.concat({1, 2, 3}, \"+\")) --> 1+2+3\n\n-- If i is greater than j the result is the empty string.\nprint(table.concat(words, \",\", 3, 2) == \"\") --> true"
   },
   "@luau/global/table.create/param/0": {
-    "documentation": ""
+    "documentation": "The number of elements to allocate in the array portion of the new table."
   },
   "@luau/global/table.create/param/1": {
-    "documentation": ""
+    "documentation": "The value to fill each element with. If omitted, elements are left as <code>nil</code>."
   },
   "@luau/global/table.create/return/0": {
-    "documentation": ""
+    "documentation": "A new table with the array portion pre-allocated to <code>count</code> elements, filled with <code>value</code> if provided."
   },
   "@luau/global/table.create": {
     "documentation": "Returns a new table populated with many instances of the specified value.",
@@ -2593,19 +2709,19 @@
       "@luau/global/table.create/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local filled = table.create(3, \"Roblox\")\nprint(table.concat(filled)) --> RobloxRobloxRoblox\n\n-- Without a value the elements are nil, but the capacity is reserved.\nlocal empty = table.create(100)\nprint(#empty) --> 0\n\n-- Pre-sizing avoids repeated array resizing when the final size is known.\nlocal squares = table.create(50)\nfor i = 1, 50 do\n\tsquares[i] = i * i\nend\nprint(#squares, squares[50]) --> 50\t2500"
   },
   "@luau/global/table.find/param/0": {
-    "documentation": ""
+    "documentation": "The array-like table to search through."
   },
   "@luau/global/table.find/param/1": {
-    "documentation": ""
+    "documentation": "The value to search for within the table."
   },
   "@luau/global/table.find/param/2": {
-    "documentation": ""
+    "documentation": "The index at which to begin searching. Defaults to <code>1</code>."
   },
   "@luau/global/table.find/return/0": {
-    "documentation": ""
+    "documentation": "The numeric index of the first occurrence of <code>needle</code>, or <code>nil</code> if not found."
   },
   "@luau/global/table.find": {
     "documentation": "Returns the index of the first occurrence of <code>needle</code> within <code>haystack</code> starting from <code>init</code>.",
@@ -2627,7 +2743,7 @@
       "@luau/global/table.find/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local letters = {\"a\", \"b\", \"c\", \"d\", \"e\"}\nprint(table.find(letters, \"d\")) --> 4\nprint(table.find(letters, \"z\")) --> nil\nprint(table.find(letters, \"b\", 3)) --> nil\n\n-- Only the first match is returned.\nlocal repeated = {\"x\", \"y\", \"x\"}\nprint(table.find(repeated, \"x\")) --> 1\nprint(table.find(repeated, \"x\", 2)) --> 3"
   },
   "@luau/global/table.foreach/param/0": {
     "documentation": "The table to be iterated over."
@@ -2649,7 +2765,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local stock = {apples = 3}\n\ntable.foreach(stock, function(key, value)\n\tprint(key, value) --> apples\t3\nend)\n\n-- Preferred replacement:\nfor key, value in stock do\n\tprint(key, value) --> apples\t3\nend"
   },
   "@luau/global/table.foreachi/param/0": {
     "documentation": "The table to be iterated over."
@@ -2671,7 +2787,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local fruits = {\"apple\", \"banana\", \"cherry\"}\n\ntable.foreachi(fruits, function(index, value)\n\tprint(index, value)\nend)\n--> 1\tapple\n--> 2\tbanana\n--> 3\tcherry\n\n-- Preferred replacement:\nfor index, value in ipairs(fruits) do\n\tprint(index, value)\nend"
   },
   "@luau/global/table.freeze/param/0": {
     "documentation": "The table to be frozen."
@@ -2697,7 +2813,7 @@
     "documentation": "The table whose size is being measured."
   },
   "@luau/global/table.getn/return/0": {
-    "documentation": ""
+    "documentation": "The length of the array portion of the table, equivalent to the <code>#</code> operator."
   },
   "@luau/global/table.getn": {
     "documentation": "<strong>Deprecated:</strong> <br>Returns the number of elements in the table passed.",
@@ -2711,7 +2827,7 @@
       "@luau/global/table.getn/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local queue = {\"first\", \"second\", \"third\"}\nprint(table.getn(queue)) --> 3\n\n-- Preferred replacement:\nprint(#queue) --> 3"
   },
   "@luau/global/table.insert": {
     "overloads": {
@@ -2746,7 +2862,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local t = {\"a\", \"b\", \"c\"}\ntable.insert(t, 2, \"new\")\nprint(table.concat(t, \", \")) --> a, new, b, c\n\n-- Inserting at position 1 shifts every element up.\ntable.insert(t, 1, \"first\")\nprint(table.concat(t, \", \")) --> first, a, new, b, c\n\n-- Inserting at #t + 1 behaves like an append.\ntable.insert(t, #t + 1, \"last\")\nprint(table.concat(t, \", \")) --> first, a, new, b, c, last"
   },
   "@luau/global/table.insert/overload/(table, Variant) -> ()/param/0": {
     "documentation": "The table that is being appended to."
@@ -2768,7 +2884,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local t = {\"a\", \"b\", \"c\"}\ntable.insert(t, \"d\")\nprint(table.concat(t, \", \")) --> a, b, c, d\nprint(#t) --> 4"
   },
   "@luau/global/table.isfrozen/param/0": {
     "documentation": "The table to check."
@@ -2788,13 +2904,13 @@
       "@luau/global/table.isfrozen/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local data = {1, 2, 3}\nprint(table.isfrozen(data)) --> false\n\ntable.freeze(data)\nprint(table.isfrozen(data)) --> true\n\n-- table.clone returns an unfrozen copy.\nprint(table.isfrozen(table.clone(data))) --> false"
   },
   "@luau/global/table.maxn/param/0": {
-    "documentation": ""
+    "documentation": "The table to scan for numeric keys."
   },
   "@luau/global/table.maxn/return/0": {
-    "documentation": ""
+    "documentation": "The largest positive numeric key in the table, or <code>0</code> if the table has no numeric keys."
   },
   "@luau/global/table.maxn": {
     "documentation": "Returns the maximum numeric key of the provided table, or zero if the table has no numeric keys.",
@@ -2808,7 +2924,7 @@
       "@luau/global/table.maxn/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "print(table.maxn({\"a\", \"b\", \"c\"})) --> 3\n\n-- Gaps are ignored, unlike the # operator which stops at a border.\nlocal sparse = {\"a\", \"b\", [10] = \"j\"}\nprint(table.maxn(sparse)) --> 10\n\n-- Non-numeric keys do not count.\nprint(table.maxn({name = \"Rex\"})) --> 0"
   },
   "@luau/global/table.move/param/0": {
     "documentation": "Source table."
@@ -2859,10 +2975,10 @@
     "code_sample": ""
   },
   "@luau/global/table.pack/param/0": {
-    "documentation": ""
+    "documentation": "The values to store sequentially in the new table."
   },
   "@luau/global/table.pack/return/0": {
-    "documentation": ""
+    "documentation": "A new table with arguments at keys <code>1</code> through <code>n</code>, plus an <code>n</code> field storing the total argument count."
   },
   "@luau/global/table.pack": {
     "documentation": "Returns a new table containing the provided values.",
@@ -2876,7 +2992,7 @@
       "@luau/global/table.pack/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local t = table.pack(1, 2, 3)\nprint(table.concat(t, \", \")) --> 1, 2, 3\nprint(t.n) --> 3\n\n-- The n field counts nil arguments, which the # operator may not.\nlocal withNil = table.pack(\"a\", nil, \"c\", nil)\nprint(withNil.n) --> 4"
   },
   "@luau/global/table.remove/param/0": {
     "documentation": "The table that is having an element removed."
@@ -2885,7 +3001,7 @@
     "documentation": "The index of the element being removed."
   },
   "@luau/global/table.remove/return/0": {
-    "documentation": ""
+    "documentation": "The value of the element that was removed, or nothing if the position is out of bounds."
   },
   "@luau/global/table.remove": {
     "documentation": "Removes the specified element from the array, shifting later elements down to fill in the empty space if possible.",
@@ -2903,10 +3019,10 @@
       "@luau/global/table.remove/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local t = {\"a\", \"b\", \"c\", \"d\"}\n\nprint(table.remove(t, 2)) --> b\nprint(table.concat(t, \", \")) --> a, c, d\n\n-- Without a position the last element is removed.\nprint(table.remove(t)) --> d\nprint(table.concat(t, \", \")) --> a, c\n\n-- Removing from an out-of-bounds position returns nothing.\nprint(table.remove(t, 10)) -->\nprint(#t) --> 2"
   },
   "@luau/global/table.sort/param/0": {
-    "documentation": ""
+    "documentation": "The array to sort in place."
   },
   "@luau/global/table.sort/param/1": {
     "documentation": "An optional comparison function to be used when comparing elements in the table. This function receives two elements, and should return true if the first element should be sorted before the second in the final order."
@@ -2925,7 +3041,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local numbers = {5, 2, 8, 1}\ntable.sort(numbers)\nprint(table.concat(numbers, \", \")) --> 1, 2, 5, 8\n\n-- A comparison function returns true when the first argument should come first.\ntable.sort(numbers, function(a, b)\n\treturn a > b\nend)\nprint(table.concat(numbers, \", \")) --> 8, 5, 2, 1\n\nlocal players = {\n\t{name = \"Ana\", score = 30},\n\t{name = \"Bo\", score = 50},\n\t{name = \"Cy\", score = 40},\n}\ntable.sort(players, function(a, b)\n\treturn a.score > b.score\nend)\nprint(players[1].name, players[2].name, players[3].name) --> Bo\tCy\tAna"
   },
   "@luau/global/table.unpack/param/0": {
     "documentation": "The list of elements to be unpacked."
@@ -2937,7 +3053,7 @@
     "documentation": "The index of the last element to unpack."
   },
   "@luau/global/table.unpack/return/0": {
-    "documentation": ""
+    "documentation": "The elements <code>list[i], list[i+1], ..., list[j]</code> as individual return values."
   },
   "@luau/global/table.unpack": {
     "documentation": "Returns all elements from the given list as a tuple.",
@@ -2959,7 +3075,7 @@
       "@luau/global/table.unpack/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#table-library",
-    "code_sample": ""
+    "code_sample": "local position = {10, 20, 30}\nlocal x, y, z = table.unpack(position)\nprint(x, y, z) --> 10\t20\t30\n\n-- i and j select a range.\nprint(table.unpack(position, 2)) --> 20\t30\nprint(table.unpack(position, 1, 2)) --> 10\t20\n\n-- The global unpack behaves the same way.\nprint(unpack == table.unpack) --> true"
   },
   "@luau/global/string": {
     "documentation": "Provides generic functions to manipulate strings.",
@@ -2986,19 +3102,19 @@
     "code_sample": ""
   },
   "@luau/global/string.byte/param/0": {
-    "documentation": ""
+    "documentation": "The string to extract byte values from."
   },
   "@luau/global/string.byte/param/1": {
-    "documentation": ""
+    "documentation": "The starting index of the range of characters to convert."
   },
   "@luau/global/string.byte/param/2": {
-    "documentation": ""
+    "documentation": "The ending index of the range of characters to convert."
   },
   "@luau/global/string.byte/return/0": {
-    "documentation": ""
+    "documentation": "The numerical byte values (<code>0</code>-<code>255</code>) of each character in the specified range."
   },
   "@luau/global/string.byte": {
-    "documentation": "Returns the internal numerical codes of the characters <code>s[i], s[i+1], ..., s[j]</code>. The default value for <code>i</code> is 1; the default value for <code>j</code> is <code>i</code>. These indices are corrected following the same rules of function string.sub.",
+    "documentation": "Returns the internal numerical codes of the characters <code>s[i], s[i+1], ..., s[j]</code>. The default value for <code>i</code> is <code>1</code>; the default value for <code>j</code> is <code>i</code>. These indices are corrected following the same rules of function string.sub.",
     "params": [
       {
         "name": "s",
@@ -3017,13 +3133,13 @@
       "@luau/global/string.byte/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "-- Single character\nprint(string.byte(\"A\")) --> 65\n\n-- Range of characters\nprint(string.byte(\"hello\", 1, 3)) --> 104 101 108\n\n-- Negative indices count from the end\nprint(string.byte(\"abc\", -1)) --> 99\n\n-- An empty range returns no values\nprint(select(\"#\", string.byte(\"abc\", 3, 1))) --> 0\n\n-- Roundtrip with string.char\nlocal a, b, c = string.byte(\"ABC\", 1, 3)\nprint(string.char(a, b, c)) --> ABC"
   },
   "@luau/global/string.char/param/0": {
-    "documentation": ""
+    "documentation": "Zero or more integers in the range <code>[0, 255]</code>, each representing a byte value."
   },
   "@luau/global/string.char/return/0": {
-    "documentation": ""
+    "documentation": "A string whose length equals the number of arguments, with each byte set to the corresponding integer value."
   },
   "@luau/global/string.char": {
     "documentation": "Receives zero or more integers and returns a string with length equal to the number of arguments, in which each character has the internal numerical code equal to its corresponding argument.",
@@ -3037,7 +3153,7 @@
       "@luau/global/string.char/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.char(72, 101, 108, 108, 111)) --> Hello\nprint(string.char(65)) --> A\n\n-- Zero arguments produce an empty string; byte 0 is still one character\nprint(#string.char()) --> 0\nprint(#string.char(0)) --> 1\n\n-- Values outside 0-255 raise an error\nlocal ok = pcall(string.char, 256)\nprint(ok) --> false\n\n-- Roundtrip with string.byte\nprint(string.char(string.byte(\"Z\"))) --> Z"
   },
   "@luau/global/string.find/param/0": {
     "documentation": "The string to search within."
@@ -3049,7 +3165,7 @@
     "documentation": "The starting index for the search."
   },
   "@luau/global/string.find/param/3": {
-    "documentation": ""
+    "documentation": "If true, turns off pattern matching and performs a plain substring search."
   },
   "@luau/global/string.find/return/0": {
     "documentation": "The starting index of the match."
@@ -3082,16 +3198,16 @@
       "@luau/global/string.find/return/1"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "local text = \"Hello, world! Hello, Roblox!\"\n\n-- Basic usage returns the start and end indices\nprint(string.find(text, \"world\")) --> 8 12\n\n-- init starts the search later in the string\nprint(string.find(text, \"Hello\", 10)) --> 15 19\n\n-- plain = true turns off pattern matching, so \"(Hello)\" is matched literally\nlocal literal = \"Hello, world! (Hello)\"\nprint(string.find(literal, \"(Hello)\", 1, true)) --> 15 21\n\n-- No match returns nil\nprint(string.find(text, \"Studio\")) --> nil"
   },
   "@luau/global/string.format/param/0": {
-    "documentation": ""
+    "documentation": "A string containing format specifiers that control how subsequent arguments are formatted."
   },
   "@luau/global/string.format/param/1": {
-    "documentation": ""
+    "documentation": "Values to be formatted according to the specifiers in the format string."
   },
   "@luau/global/string.format/return/0": {
-    "documentation": ""
+    "documentation": "The format string with each specifier replaced by the formatted representation of the corresponding argument."
   },
   "@luau/global/string.format": {
     "documentation": "Returns a formatted version of its variable number of arguments following the description given in its first argument, which must be a string.",
@@ -3112,13 +3228,13 @@
     "code_sample": ""
   },
   "@luau/global/string.gmatch/param/0": {
-    "documentation": ""
+    "documentation": "The string to search for pattern matches."
   },
   "@luau/global/string.gmatch/param/1": {
-    "documentation": ""
+    "documentation": "The pattern to match repeatedly against the string."
   },
   "@luau/global/string.gmatch/return/0": {
-    "documentation": ""
+    "documentation": "An iterator function that returns the next match (or captures) each time it is called."
   },
   "@luau/global/string.gmatch": {
     "documentation": "Returns an iterator function that returns the next captures from pattern over the string <code>s</code> each time it's called.",
@@ -3148,13 +3264,13 @@
     "documentation": "Determines what should replace the occurrence(s) of the given pattern."
   },
   "@luau/global/string.gsub/param/3": {
-    "documentation": "The maximum number of substitutions to make."
+    "documentation": "The maximum number of substitutions to make. If omitted, every occurrence is replaced."
   },
   "@luau/global/string.gsub/return/0": {
-    "documentation": ""
+    "documentation": "A copy of <code>s</code> with pattern occurrences replaced."
   },
   "@luau/global/string.gsub/return/1": {
-    "documentation": ""
+    "documentation": "The total number of substitutions made."
   },
   "@luau/global/string.gsub": {
     "documentation": "Returns a copy of <code>s</code> in which all or the first <code>n</code> occurrences of the pattern are replaced with the given replacement. The second value returned is the total number of substitutions made.",
@@ -3172,7 +3288,7 @@
         "documentation": "@luau/global/string.gsub/param/2"
       },
       {
-        "name": "replacements",
+        "name": "n",
         "documentation": "@luau/global/string.gsub/param/3"
       }
     ],
@@ -3184,10 +3300,10 @@
     "code_sample": ""
   },
   "@luau/global/string.len/param/0": {
-    "documentation": ""
+    "documentation": "The string to measure."
   },
   "@luau/global/string.len/return/0": {
-    "documentation": ""
+    "documentation": "The number of bytes in the string."
   },
   "@luau/global/string.len": {
     "documentation": "Returns the length of a string.",
@@ -3201,13 +3317,13 @@
       "@luau/global/string.len/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.len(\"Hello\")) --> 5\nprint(string.len(\"\")) --> 0\n\n-- Embedded null bytes are counted\nprint(string.len(\"ab\\0cd\")) --> 5\n\n-- Bytes, not characters\nprint(string.len(\"\u00e9\")) --> 2\n\n-- Equivalent to the # length operator\nlocal name = \"Roblox\"\nprint(string.len(name) == #name) --> true"
   },
   "@luau/global/string.lower/param/0": {
-    "documentation": ""
+    "documentation": "The string to convert to lowercase."
   },
   "@luau/global/string.lower/return/0": {
-    "documentation": ""
+    "documentation": "A copy of the string with all uppercase ASCII letters changed to lowercase."
   },
   "@luau/global/string.lower": {
     "documentation": "Returns a copy of a string with all uppercase letters changed to lowercase.",
@@ -3221,22 +3337,22 @@
       "@luau/global/string.lower/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.lower(\"HELLO\")) --> hello\nprint(string.lower(\"Hello World!\")) --> hello world!\n\n-- Non-letter characters are unaffected\nprint(string.lower(\"Roblox 123!\")) --> roblox 123!\n\n-- Only ASCII letters are converted\nprint(string.lower(\"\u00c9\") == \"\u00c9\") --> true"
   },
   "@luau/global/string.match/param/0": {
-    "documentation": ""
+    "documentation": "The string to search for a pattern match."
   },
   "@luau/global/string.match/param/1": {
-    "documentation": ""
+    "documentation": "The pattern to match against the string."
   },
   "@luau/global/string.match/param/2": {
-    "documentation": ""
+    "documentation": "The byte position at which to start searching."
   },
   "@luau/global/string.match/return/0": {
-    "documentation": ""
+    "documentation": "The captured substrings if the pattern contains captures, or the whole match otherwise; <code>nil</code> if no match is found."
   },
   "@luau/global/string.match": {
-    "documentation": "Looks for the first match of pattern in the string <code>s</code>. If a match is found, it is returned; otherwise, it returns <code>nil</code>. A third, optional numerical argument, init, specifies where to start the search.",
+    "documentation": "Looks for the first match of <code>pattern</code> in the string <code>s</code>.",
     "params": [
       {
         "name": "s",
@@ -3255,16 +3371,16 @@
       "@luau/global/string.match/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "-- Extract the matched substring\nprint(string.match(\"I have 42 cats\", \"%d+\")) --> 42\n\n-- Multiple captures are returned as separate values\nlocal year, month, day = string.match(\"2024-03-15\", \"(%d+)-(%d+)-(%d+)\")\nprint(year, month, day) --> 2024 03 15\n\n-- No match returns nil\nprint(string.match(\"hello\", \"%d+\")) --> nil\n\n-- init skips ahead\nprint(string.match(\"foo123bar456\", \"%d+\", 7)) --> 456\n\n-- Anchored pattern\nprint(string.match(\"hello\", \"^%a+\")) --> hello"
   },
   "@luau/global/string.pack/param/0": {
-    "documentation": ""
+    "documentation": "A format string that describes the layout and types of the values to pack."
   },
   "@luau/global/string.pack/param/1": {
-    "documentation": ""
+    "documentation": "The values to serialize into binary form according to the format string."
   },
   "@luau/global/string.pack/return/0": {
-    "documentation": ""
+    "documentation": "A binary string containing the arguments packed according to the format string."
   },
   "@luau/global/string.pack": {
     "documentation": "Returns a binary string containing the provided arguments.",
@@ -3285,10 +3401,10 @@
     "code_sample": ""
   },
   "@luau/global/string.packsize/param/0": {
-    "documentation": ""
+    "documentation": "A format string describing the packing layout (must not contain variable-length options <code>s</code> or <code>z</code>)."
   },
   "@luau/global/string.packsize/return/0": {
-    "documentation": ""
+    "documentation": "The total number of bytes that a string packed with the given format would occupy."
   },
   "@luau/global/string.packsize": {
     "documentation": "Returns the size in bytes of any string packed with a given description.",
@@ -3302,16 +3418,16 @@
       "@luau/global/string.packsize/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.packsize(\"<i4\")) --> 4\nprint(string.packsize(\"<i4i2\")) --> 6\nprint(string.packsize(\"<BI2d\")) --> 11\n\n-- Variable-length options (s and z) are not allowed\nlocal ok = pcall(string.packsize, \"z\")\nprint(ok) --> false\n\n-- The size matches what pack produces\nprint(#string.pack(\"<i4i2\", 1, 2) == string.packsize(\"<i4i2\")) --> true"
   },
   "@luau/global/string.rep/param/0": {
-    "documentation": ""
+    "documentation": "The string to repeat."
   },
   "@luau/global/string.rep/param/1": {
-    "documentation": ""
+    "documentation": "The number of times to repeat the string."
   },
   "@luau/global/string.rep/return/0": {
-    "documentation": ""
+    "documentation": "A string formed by concatenating <code>n</code> copies of <code>s</code>, or an empty string if <code>n</code> is zero or negative."
   },
   "@luau/global/string.rep": {
     "documentation": "Returns a string that is the concatenation of <code>n</code> copies of the string <code>s</code>.",
@@ -3329,13 +3445,13 @@
       "@luau/global/string.rep/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.rep(\"ab\", 3)) --> ababab\nprint(string.rep(\"Go! \", 2) .. \"|\") --> Go! Go! |\n\n-- Zero or negative repeats return an empty string\nprint(#string.rep(\"x\", 0)) --> 0\nprint(#string.rep(\"x\", -1)) --> 0\n\n-- Useful for padding or separators\nlocal separator = string.rep(\"-\", 20)\nprint(separator) --> --------------------"
   },
   "@luau/global/string.reverse/param/0": {
-    "documentation": ""
+    "documentation": "The string to reverse."
   },
   "@luau/global/string.reverse/return/0": {
-    "documentation": ""
+    "documentation": "A new string with the bytes of <code>s</code> in reverse order."
   },
   "@luau/global/string.reverse": {
     "documentation": "Returns a string that is the string <code>s</code> reversed.",
@@ -3349,7 +3465,7 @@
       "@luau/global/string.reverse/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.reverse(\"hello\")) --> olleh\nprint(string.reverse(\"Roblox\")) --> xolboR\nprint(string.reverse(\"a\")) --> a\nprint(#string.reverse(\"\")) --> 0\n\n-- Palindrome check\nlocal function isPalindrome(text)\n\tlocal lower = string.lower(text)\n\treturn lower == string.reverse(lower)\nend\nprint(isPalindrome(\"racecar\")) --> true\nprint(isPalindrome(\"hello\")) --> false"
   },
   "@luau/global/string.split/param/0": {
     "documentation": "The string to split."
@@ -3358,7 +3474,7 @@
     "documentation": "The separator character(s) to be used for splitting the string."
   },
   "@luau/global/string.split/return/0": {
-    "documentation": ""
+    "documentation": "A table of substrings produced by splitting <code>s</code> at each occurrence of the separator."
   },
   "@luau/global/string.split": {
     "documentation": "Splits a string into parts based on the defined separator character(s), returning a table of ordered results.",
@@ -3376,22 +3492,22 @@
       "@luau/global/string.split/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "local values = string.split(\"a,b,c\", \",\")\nprint(values[1], values[2], values[3]) --> a b c\n\n-- The method form works too, and the default separator is \",\"\nprint(#(\"x,y\"):split()) --> 2\n\n-- Empty slices are kept as empty strings\nlocal parts = string.split(\"foo,,bar\", \",\")\nprint(#parts, parts[2] == \"\") --> 3 true\nprint(#string.split(\",,\", \",\")) --> 3\n\n-- An empty input returns a single empty string\nlocal empty = string.split(\"\", \",\")\nprint(#empty, empty[1] == \"\") --> 1 true\n\n-- Whitespace is preserved\nprint(string.split(\"foo , bar\", \",\")[1] == \"foo \") --> true\n\n-- Separators can be several characters, including non-ASCII ones\nlocal words = string.split(\"hello\u2022world\", \"\u2022\")\nprint(words[1], words[2]) --> hello world"
   },
   "@luau/global/string.sub/param/0": {
-    "documentation": ""
+    "documentation": "The source string to extract a substring from."
   },
   "@luau/global/string.sub/param/1": {
-    "documentation": ""
+    "documentation": "The starting byte position of the substring (negative values count from the end)."
   },
   "@luau/global/string.sub/param/2": {
-    "documentation": ""
+    "documentation": "The ending byte position of the substring, inclusive (negative values count from the end)."
   },
   "@luau/global/string.sub/return/0": {
-    "documentation": ""
+    "documentation": "The substring from position <code>i</code> to <code>j</code> inclusive, or an empty string if the range is empty."
   },
   "@luau/global/string.sub": {
-    "documentation": "Returns the substring of <code>s</code> that starts at <code>i</code> and continues until and including <code>j</code>. <code>i</code> and <code>j</code> can be negative. <code>i</code> defaults to 1 and <code>j</code> defaults to <code>-1</code>.",
+    "documentation": "Returns the substring of <code>s</code> that starts at <code>i</code> and continues until and including <code>j</code>. <code>i</code> and <code>j</code> can be negative. <code>i</code> defaults to <code>1</code> and <code>j</code> defaults to <code>-1</code>.",
     "params": [
       {
         "name": "s",
@@ -3410,16 +3526,16 @@
       "@luau/global/string.sub/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "local text = \"Hello, world!\"\nprint(string.sub(text, 1, 5)) --> Hello\nprint(string.sub(text, 8)) --> world!\nprint(string.sub(text, -6)) --> world!\nprint(string.sub(text, -6, -2)) --> world\n\n-- Extract a file extension\nlocal filename = \"script.lua\"\nlocal dot = string.find(filename, \"%.\")\nprint(string.sub(filename, dot + 1)) --> lua\n\n-- Out-of-range values are corrected; an empty range returns an empty string\nprint(string.sub(\"abc\", 0, 10)) --> abc\nprint(#string.sub(\"abc\", 3, 1)) --> 0"
   },
   "@luau/global/string.unpack/param/0": {
-    "documentation": ""
+    "documentation": "The format string that describes how the binary data was packed."
   },
   "@luau/global/string.unpack/param/1": {
-    "documentation": ""
+    "documentation": "The binary string to unpack values from."
   },
   "@luau/global/string.unpack/param/2": {
-    "documentation": ""
+    "documentation": "The byte position in <code>data</code> at which to begin reading."
   },
   "@luau/global/string.unpack/return/0": {
     "documentation": "The values packed into the provided binary string, plus the index of the first unread byte."
@@ -3444,13 +3560,13 @@
       "@luau/global/string.unpack/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "local packed = string.pack(\"<i4z\", 1000, \"hi\")\n\n-- Returns each value, followed by the index of the first unread byte\nlocal number, text, nextIndex = string.unpack(\"<i4z\", packed)\nprint(number, text, nextIndex) --> 1000 hi 8\n\n-- The third argument chooses where reading starts\nlocal second, after = string.unpack(\"z\", packed, 5)\nprint(second, after) --> hi 8"
   },
   "@luau/global/string.upper/param/0": {
-    "documentation": ""
+    "documentation": "The string to convert to uppercase."
   },
   "@luau/global/string.upper/return/0": {
-    "documentation": ""
+    "documentation": "A copy of the string with all lowercase ASCII letters changed to uppercase."
   },
   "@luau/global/string.upper": {
     "documentation": "Returns a copy of a string with all lowercase letters changed to uppercase.",
@@ -3464,7 +3580,7 @@
       "@luau/global/string.upper/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#string-library",
-    "code_sample": ""
+    "code_sample": "print(string.upper(\"hello\")) --> HELLO\nprint(string.upper(\"Hello World!\")) --> HELLO WORLD!\n\n-- Non-letter characters are unaffected\nprint(string.upper(\"roblox 123!\")) --> ROBLOX 123!\n\n-- Only ASCII letters are converted\nprint(string.upper(\"\u00e9\") == \"\u00e9\") --> true"
   },
   "@luau/global/utf8": {
     "documentation": "This library provides basic support for <code>UTF-8</code> encoding.",
@@ -3483,10 +3599,10 @@
     "code_sample": ""
   },
   "@luau/global/utf8.char/param/0": {
-    "documentation": ""
+    "documentation": "Zero or more integer codepoints in the range <code>[0, 0x10ffff]</code> to encode."
   },
   "@luau/global/utf8.char/return/0": {
-    "documentation": ""
+    "documentation": "A string containing the concatenated UTF-8 byte sequences for each codepoint."
   },
   "@luau/global/utf8.char": {
     "documentation": "Converts zero or more codepoints to UTF-8 byte sequences.",
@@ -3500,19 +3616,19 @@
       "@luau/global/utf8.char/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "print(utf8.char(72, 105)) --> Hi\nprint(utf8.char(233)) --> \u00e9\nprint(utf8.char(0x20AC)) --> \u20ac\n\n-- Multi-byte codepoints produce multi-byte strings\nprint(#utf8.char(0x20AC)) --> 3\n\n-- Zero codepoints give an empty string\nprint(utf8.char() == \"\") --> true"
   },
   "@luau/global/utf8.codes/param/0": {
     "documentation": "The string to iterate over."
   },
   "@luau/global/utf8.codes/return/0": {
-    "documentation": ""
+    "documentation": "The iterator function that, on each call, returns the byte position and codepoint of the next character."
   },
   "@luau/global/utf8.codes/return/1": {
-    "documentation": ""
+    "documentation": "The input string (passed as the invariant state to the iterator)."
   },
   "@luau/global/utf8.codes/return/2": {
-    "documentation": ""
+    "documentation": "The initial control value (<code>0</code>) for the iterator."
   },
   "@luau/global/utf8.codes": {
     "documentation": "Returns an iterator function that iterates over all codepoints in a given string.",
@@ -3528,19 +3644,19 @@
       "@luau/global/utf8.codes/return/2"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "local str = \"h\u00e9llo\"\nfor position, codepoint in utf8.codes(str) do\n\tprint(position, codepoint)\nend\n--> 1 104\n--> 2 233\n--> 4 108\n--> 5 108\n--> 6 111\n\n-- Invalid byte sequences raise an error\nlocal ok = pcall(function()\n\tfor _ in utf8.codes(\"\\xff\") do\n\tend\nend)\nprint(ok) --> false"
   },
   "@luau/global/utf8.codepoint/param/0": {
-    "documentation": ""
+    "documentation": "The UTF-8 encoded string to extract codepoints from."
   },
   "@luau/global/utf8.codepoint/param/1": {
-    "documentation": "The index of the codepoint that should be fetched from this string."
+    "documentation": "The byte position at which to start reading codepoints."
   },
   "@luau/global/utf8.codepoint/param/2": {
-    "documentation": "The index of the last codepoint between <code>i</code> and <code>j</code> that will be returned. If excluded, this will default to the value of <code>i</code>."
+    "documentation": "The last byte position at which a codepoint may start. If excluded, this defaults to the value of <code>i</code>, so a single codepoint is returned."
   },
   "@luau/global/utf8.codepoint/return/0": {
-    "documentation": ""
+    "documentation": "The codepoints as integers for all characters that start between byte positions <code>i</code> and <code>j</code>."
   },
   "@luau/global/utf8.codepoint": {
     "documentation": "Returns the codepoints (as integers) from all codepoints in a given string.",
@@ -3562,19 +3678,19 @@
       "@luau/global/utf8.codepoint/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "print(utf8.codepoint(\"h\u00e9llo\")) --> 104\n\n-- Byte positions i through j are inclusive\nprint(utf8.codepoint(\"h\u00e9llo\", 1, 2)) --> 104 233\n\n-- Negative positions count from the end\nprint(utf8.codepoint(\"h\u00e9llo\", -1)) --> 111\n\n-- Collect every codepoint in a string\nlocal codepoints = {utf8.codepoint(\"h\u00e9llo\", 1, -1)}\nprint(#codepoints) --> 5"
   },
   "@luau/global/utf8.len/param/0": {
-    "documentation": ""
+    "documentation": "The UTF-8 encoded string to measure."
   },
   "@luau/global/utf8.len/param/1": {
-    "documentation": "The starting position."
+    "documentation": "The byte position at which to start counting."
   },
   "@luau/global/utf8.len/param/2": {
-    "documentation": "The ending position."
+    "documentation": "The last byte position at which a codepoint may start."
   },
   "@luau/global/utf8.len/return/0": {
-    "documentation": ""
+    "documentation": "The number of UTF-8 codepoints in the specified range, or <code>nil</code> followed by the byte position of the first invalid byte sequence."
   },
   "@luau/global/utf8.len": {
     "documentation": "Returns the number of UTF-8 codepoints in a given string.",
@@ -3596,19 +3712,19 @@
       "@luau/global/utf8.len/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "local str = \"h\u00e9llo\"\nprint(#str) --> 6 (bytes)\nprint(utf8.len(str)) --> 5 (characters)\n\n-- Count from a byte position (must start a character)\nprint(utf8.len(str, 4)) --> 3\n\n-- Invalid sequences return nil and the position of the first invalid byte\nprint(utf8.len(\"ab\\xffcd\")) --> nil 3"
   },
   "@luau/global/utf8.offset/param/0": {
-    "documentation": ""
+    "documentation": "The UTF-8 encoded string to search within."
   },
   "@luau/global/utf8.offset/param/1": {
-    "documentation": ""
+    "documentation": "The character offset to seek. Positive values count forward, negative values count backward, and <code>0</code> finds the start of the character at byte position <code>i</code>."
   },
   "@luau/global/utf8.offset/param/2": {
-    "documentation": ""
+    "documentation": "The byte position from which to start counting. Defaults to <code>1</code> when <code>n</code> is non-negative and <code>#s + 1</code> when <code>n</code> is negative."
   },
   "@luau/global/utf8.offset/return/0": {
-    "documentation": ""
+    "documentation": "The byte position where the target codepoint begins, or <code>nil</code> if the character is not within the string."
   },
   "@luau/global/utf8.offset": {
     "documentation": "Returns the position (in bytes) where the encoding of the <code>n</code>\u2011th codepoint of <code>s</code> (counting from byte position <code>i</code>) starts.",
@@ -3630,19 +3746,19 @@
       "@luau/global/utf8.offset/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "local str = \"h\u00e9llo\"\nprint(utf8.offset(str, 3)) --> 4 (third character starts at byte 4)\n\n-- Negative n counts from the end\nprint(utf8.offset(str, -1)) --> 6\n\n-- n = 0 finds the start of the character containing byte i\nprint(utf8.offset(str, 0, 3)) --> 2\n\n-- Characters beyond the string return nil\nprint(utf8.offset(str, 10)) --> nil\n\n-- Slice off the first two characters\nprint(string.sub(str, utf8.offset(str, 3))) --> llo"
   },
   "@luau/global/utf8.graphemes/param/0": {
-    "documentation": ""
+    "documentation": "The UTF-8 encoded string to iterate over for grapheme clusters."
   },
   "@luau/global/utf8.graphemes/param/1": {
-    "documentation": ""
+    "documentation": "The starting byte position within the string. Negative values count from the end."
   },
   "@luau/global/utf8.graphemes/param/2": {
-    "documentation": ""
+    "documentation": "The ending byte position within the string. Negative values count from the end."
   },
   "@luau/global/utf8.graphemes/return/0": {
-    "documentation": ""
+    "documentation": "An iterator function that returns the start and end byte positions of each grapheme cluster."
   },
   "@luau/global/utf8.graphemes": {
     "documentation": "Returns an iterator function that iterates over the grapheme clusters of a given string.",
@@ -3664,13 +3780,13 @@
       "@luau/global/utf8.graphemes/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "-- \"e\" followed by a combining acute accent is one grapheme but two codepoints\nlocal str = \"ae\\u{0301}b\"\nprint(utf8.len(str)) --> 4\n\nfor first, last in utf8.graphemes(str) do\n\tlocal grapheme = string.sub(str, first, last)\n\tprint(first, last, #grapheme)\nend\n--> 1 1 1\n--> 2 4 3\n--> 5 5 1"
   },
   "@luau/global/utf8.nfcnormalize/param/0": {
-    "documentation": ""
+    "documentation": "The UTF-8 encoded string to normalize."
   },
   "@luau/global/utf8.nfcnormalize/return/0": {
-    "documentation": ""
+    "documentation": "The NFC-normalized string with decomposed characters composed into their precomposed equivalents."
   },
   "@luau/global/utf8.nfcnormalize": {
     "documentation": "Converts the input string to Normal Form C.",
@@ -3684,13 +3800,13 @@
       "@luau/global/utf8.nfcnormalize/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "local decomposed = \"e\\u{0301}\" -- \"e\" plus a combining acute accent\nlocal composed = utf8.nfcnormalize(decomposed)\n\nprint(utf8.len(decomposed)) --> 2\nprint(utf8.len(composed)) --> 1\nprint(composed == \"\\u{00E9}\") --> true"
   },
   "@luau/global/utf8.nfdnormalize/param/0": {
     "documentation": "The string to convert."
   },
   "@luau/global/utf8.nfdnormalize/return/0": {
-    "documentation": ""
+    "documentation": "The NFD-normalized string with precomposed characters decomposed into their component parts."
   },
   "@luau/global/utf8.nfdnormalize": {
     "documentation": "Converts the input string to Normal Form D.",
@@ -3704,18 +3820,19 @@
       "@luau/global/utf8.nfdnormalize/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "local composed = \"\\u{00E9}\" -- precomposed \"\u00e9\"\nlocal decomposed = utf8.nfdnormalize(composed)\n\nprint(utf8.len(composed)) --> 1\nprint(utf8.len(decomposed)) --> 2\nprint(decomposed == \"e\\u{0301}\") --> true"
   },
   "@luau/global/utf8.charpattern": {
     "documentation": "The pattern <code>\"[%z\\x01-\\x7F\\xC2-\\xF4][\\x80-\\xBF]*\"</code>, which matches exactly zero or more UTF-8 byte sequences, assuming that the subject is a valid UTF-8 string.",
     "learn_more_link": "https://luau.org/library/#utf8-library",
-    "code_sample": ""
+    "code_sample": "-- Iterate over each UTF-8 character as its own string\nlocal text = \"a\u00f1\u20ac\"\nlocal characters = {}\nfor character in string.gmatch(text, utf8.charpattern) do\n\ttable.insert(characters, character)\nend\nprint(#characters) --> 3\nprint(#text) --> 6 (bytes)\n\n-- Multi-byte characters stay intact\nprint(#characters[2], #characters[3]) --> 2 3"
   },
   "@luau/global/coroutine": {
     "documentation": "A function that executes alongside the main thread.",
     "keys": {
       "close": "@luau/global/coroutine.close",
       "create": "@luau/global/coroutine.create",
+      "finally": "@luau/global/coroutine.finally",
       "isyieldable": "@luau/global/coroutine.isyieldable",
       "resume": "@luau/global/coroutine.resume",
       "running": "@luau/global/coroutine.running",
@@ -3727,7 +3844,7 @@
     "code_sample": ""
   },
   "@luau/global/coroutine.close/param/0": {
-    "documentation": ""
+    "documentation": "The coroutine thread to close."
   },
   "@luau/global/coroutine.close/return/0": {
     "documentation": "<code>true</code> unless the coroutine being closed is in an error state."
@@ -3748,13 +3865,13 @@
       "@luau/global/coroutine.close/return/1"
     ],
     "learn_more_link": "https://luau.org/library/#coroutine-library",
-    "code_sample": ""
+    "code_sample": "local waiting = coroutine.create(function()\n\tcoroutine.yield()\nend)\ncoroutine.resume(waiting)\n\nprint(coroutine.status(waiting)) --> suspended\nprint(coroutine.close(waiting)) --> true\nprint(coroutine.status(waiting)) --> dead\nprint(coroutine.resume(waiting)) --> false cannot resume dead coroutine\n\n-- Closing a coroutine that died with an error returns false plus the error\nlocal failed = coroutine.create(function()\n\terror(\"boom\", 0)\nend)\ncoroutine.resume(failed)\nprint(coroutine.close(failed)) --> false boom"
   },
   "@luau/global/coroutine.create/param/0": {
-    "documentation": ""
+    "documentation": "The Luau function to use as the coroutine body."
   },
   "@luau/global/coroutine.create/return/0": {
-    "documentation": ""
+    "documentation": "A new coroutine in the suspended state, ready to be resumed."
   },
   "@luau/global/coroutine.create": {
     "documentation": "Creates a new coroutine, with body f. f must be a Luau function.",
@@ -3768,7 +3885,29 @@
       "@luau/global/coroutine.create/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#coroutine-library",
-    "code_sample": ""
+    "code_sample": "local function greet(name, punctuation)\n\tprint(\"Hello, \" .. name .. punctuation)\nend\n\nlocal greeter = coroutine.create(greet)\nprint(type(greeter), coroutine.status(greeter)) --> thread suspended\n\n-- Nothing has printed yet; the arguments of the first resume go to the body\ncoroutine.resume(greeter, \"Ada\", \"!\") --> Hello, Ada!\nprint(coroutine.status(greeter)) --> dead\n\n-- A producer that yields one more repetition of a word on each resume\nlocal function repeatThis(word)\n\tlocal repetition = \"\"\n\twhile true do\n\t\t-- Do one repetition then yield the result\n\t\trepetition = repetition .. word\n\t\tcoroutine.yield(repetition)\n\tend\nend\n\nlocal repetitionCoro = coroutine.create(repeatThis)\nprint(coroutine.resume(repetitionCoro, \"Hello\")) --> true Hello\nprint(coroutine.resume(repetitionCoro)) --> true HelloHello\nprint(coroutine.resume(repetitionCoro)) --> true HelloHelloHello"
+  },
+  "@luau/global/coroutine.finally/param/0": {
+    "documentation": "The coroutine thread to observe."
+  },
+  "@luau/global/coroutine.finally/param/1": {
+    "documentation": "Function or a callable object to invoke."
+  },
+  "@luau/global/coroutine.finally": {
+    "documentation": "Registers a callback to invoke when a coroutine finishes, errors, or is closed.",
+    "params": [
+      {
+        "name": "co",
+        "documentation": "@luau/global/coroutine.finally/param/0"
+      },
+      {
+        "name": "callback",
+        "documentation": "@luau/global/coroutine.finally/param/1"
+      }
+    ],
+    "returns": [],
+    "learn_more_link": "https://luau.org/library/#coroutine-library",
+    "code_sample": "local function observe(co, label)\n\tcoroutine.finally(co, function(status, ...)\n\t\tprint(label, status, ...)\n\tend)\nend\n\nlocal finishing = coroutine.create(function()\n\treturn \"result\"\nend)\nobserve(finishing, \"finishing\") --> finishing finished result\ncoroutine.resume(finishing)\n\nlocal failing = coroutine.create(function()\n\terror(\"boom\", 0)\nend)\nobserve(failing, \"failing\") --> failing error boom\ncoroutine.resume(failing)\n\nlocal cancelled = coroutine.create(function()\n\tcoroutine.yield()\nend)\ncoroutine.resume(cancelled)\nobserve(cancelled, \"cancelled\") --> cancelled cancelled\ncoroutine.close(cancelled)"
   },
   "@luau/global/coroutine.isyieldable/return/0": {
     "documentation": "Whether or not the coroutine can safely yield at this point."
@@ -3780,19 +3919,19 @@
       "@luau/global/coroutine.isyieldable/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#coroutine-library",
-    "code_sample": ""
+    "code_sample": "local worker = coroutine.create(function()\n\tprint(coroutine.isyieldable()) --> true\n\n\t-- pcall is one of the few C functions that can be yielded across\n\tprint(pcall(coroutine.isyieldable)) --> true true\nend)\n\ncoroutine.resume(worker)"
   },
   "@luau/global/coroutine.resume/param/0": {
-    "documentation": ""
+    "documentation": "The coroutine thread to resume."
   },
   "@luau/global/coroutine.resume/param/1": {
-    "documentation": ""
+    "documentation": "Arguments passed to the coroutine body function (on first resume) or returned from <code>yield()</code> inside the coroutine (on subsequent resumes)."
   },
   "@luau/global/coroutine.resume/return/0": {
-    "documentation": ""
+    "documentation": "<code>true</code> if the coroutine ran without errors, <code>false</code> if an error occurred."
   },
   "@luau/global/coroutine.resume/return/1": {
-    "documentation": ""
+    "documentation": "The values passed to <code>yield()</code> or returned by the body function on success, or the error message on failure."
   },
   "@luau/global/coroutine.resume": {
     "documentation": "Starts or continues the execution of coroutine <code>co</code>.",
@@ -3814,7 +3953,7 @@
     "code_sample": ""
   },
   "@luau/global/coroutine.running/return/0": {
-    "documentation": ""
+    "documentation": "The currently running thread. Outside any coroutine, this is the thread the script itself is running on."
   },
   "@luau/global/coroutine.running": {
     "documentation": "Returns the running coroutine.",
@@ -3826,10 +3965,10 @@
     "code_sample": ""
   },
   "@luau/global/coroutine.status/param/0": {
-    "documentation": ""
+    "documentation": "The coroutine thread to query."
   },
   "@luau/global/coroutine.status/return/0": {
-    "documentation": ""
+    "documentation": "One of <code>\"running\"</code>, <code>\"suspended\"</code>, <code>\"normal\"</code>, or <code>\"dead\"</code>."
   },
   "@luau/global/coroutine.status": {
     "documentation": "Returns the status of coroutine co as a string.",
@@ -3846,10 +3985,10 @@
     "code_sample": ""
   },
   "@luau/global/coroutine.wrap/param/0": {
-    "documentation": ""
+    "documentation": "The Luau function to use as the coroutine body."
   },
   "@luau/global/coroutine.wrap/return/0": {
-    "documentation": ""
+    "documentation": "A wrapper function that resumes the coroutine each time it is called, returning the yielded or returned values directly (without the boolean status). Raises an error if the coroutine errors."
   },
   "@luau/global/coroutine.wrap": {
     "documentation": "Creates a new coroutine and returns a function that, when called, resumes the coroutine.",
@@ -3866,10 +4005,10 @@
     "code_sample": ""
   },
   "@luau/global/coroutine.yield/param/0": {
-    "documentation": ""
+    "documentation": "Values to return as additional results from the corresponding <code>resume()</code> call."
   },
   "@luau/global/coroutine.yield/return/0": {
-    "documentation": ""
+    "documentation": "The arguments passed to the next <code>resume()</code> call that continues this coroutine."
   },
   "@luau/global/coroutine.yield": {
     "documentation": "Suspends execution of the coroutine.",
@@ -3883,7 +4022,7 @@
       "@luau/global/coroutine.yield/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#coroutine-library",
-    "code_sample": ""
+    "code_sample": "local conversation = coroutine.create(function()\n\tlocal reply = coroutine.yield(\"What is your name?\")\n\tprint(\"Got reply:\", reply)\n\tlocal another = coroutine.yield(\"And your favorite color?\", \"(optional)\")\n\tprint(\"Got reply:\", another)\nend)\n\nprint(coroutine.resume(conversation)) --> true What is your name?\nprint(coroutine.resume(conversation, \"Ada\")) --> Got reply: Ada\n-- true And your favorite color? (optional)\nprint(coroutine.resume(conversation, \"green\")) --> Got reply: green\n-- true"
   },
   "@luau/global/assert/param/0": {
     "documentation": "The value that will be asserted against."
@@ -3892,7 +4031,7 @@
     "documentation": "The text that will be shown in the error if the assertion fails."
   },
   "@luau/global/assert/return/0": {
-    "documentation": ""
+    "documentation": "All values originally passed to <code>assert</code> if the assertion succeeds."
   },
   "@luau/global/assert": {
     "documentation": "Throws an error if the provided <code>value</code> resolves to <code>false</code> or <code>nil</code>.",
@@ -3916,7 +4055,7 @@
     "documentation": "The name of the operation that should be performed by the garbage collector."
   },
   "@luau/global/collectgarbage/return/0": {
-    "documentation": ""
+    "documentation": "The result of the garbage collector operation; for the <code>count</code> option, returns the total memory in use in kilobytes."
   },
   "@luau/global/collectgarbage": {
     "documentation": "<strong>Deprecated:</strong> <br>Performs the specified operation of the garbage collector.",
@@ -3930,7 +4069,7 @@
       "@luau/global/collectgarbage/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "-- \"count\" is the only option available in Roblox's sandbox\nlocal kilobytes = collectgarbage(\"count\")\nprint(`Luau is using {math.floor(kilobytes)} KB of memory`)"
   },
   "@luau/global/error/param/0": {
     "documentation": "The error message to display."
@@ -3955,7 +4094,7 @@
     "code_sample": ""
   },
   "@luau/global/gcinfo/return/0": {
-    "documentation": ""
+    "documentation": "The total memory heap size in kilobytes."
   },
   "@luau/global/gcinfo": {
     "documentation": "Returns the total memory heap size in kilobytes.",
@@ -3964,13 +4103,13 @@
       "@luau/global/gcinfo/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local heapKilobytes = gcinfo()\nprint(`The heap is using {heapKilobytes} KB`)\nprint(type(heapKilobytes)) --> number"
   },
   "@luau/global/getfenv/param/0": {
     "documentation": "The stack level (int) of the environment to be returned; or the function whose environment will be returned."
   },
   "@luau/global/getfenv/return/0": {
-    "documentation": ""
+    "documentation": "The environment table of the specified function or stack level."
   },
   "@luau/global/getfenv": {
     "documentation": "<strong>Deprecated:</strong> This function allows uncontrolled change of the global/function environment and disables script optimizations. Changes to the environment are not tracked by the script analysis tooling and may result in missing or incorrect warnings. As a replacement, consider using <code>debug.info()</code> instead.<br>Returns the current environment in use by the caller, as a dictionary.",
@@ -3984,16 +4123,16 @@
       "@luau/global/getfenv/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "-- Level 0 is the global environment of the current script\nlocal env = getfenv(0)\nprint(env.print == print) --> true\n\n-- The same table is returned every time within the same thread\nprint(getfenv(0) == env) --> true"
   },
   "@luau/global/getmetatable/param/0": {
-    "documentation": "The object to fetch the metatable of."
+    "documentation": "The value to fetch the metatable of."
   },
   "@luau/global/getmetatable/return/0": {
-    "documentation": ""
+    "documentation": "The metatable of <code>t</code>, the value of the <code>__metatable</code> metamethod if set, or <code>nil</code> if no metatable exists."
   },
   "@luau/global/getmetatable": {
-    "documentation": "Returns the metatable of the given table.",
+    "documentation": "Returns the metatable of the given value.",
     "params": [
       {
         "name": "t",
@@ -4010,13 +4149,13 @@
     "documentation": "A table whose elements are to be iterated over."
   },
   "@luau/global/ipairs/return/0": {
-    "documentation": ""
+    "documentation": "An iterator function that returns the next index-value pair on each call."
   },
   "@luau/global/ipairs/return/1": {
-    "documentation": ""
+    "documentation": "The table <code>t</code> passed as the invariant state."
   },
   "@luau/global/ipairs/return/2": {
-    "documentation": ""
+    "documentation": "The initial control value <code>0</code>."
   },
   "@luau/global/ipairs": {
     "documentation": "Returns an iterator function and the table for use in a for loop.",
@@ -4041,7 +4180,7 @@
     "documentation": "An optional chunk name for error messages and debug information. If unspecified, Luau uses the <code>contents</code> string."
   },
   "@luau/global/loadstring/return/0": {
-    "documentation": ""
+    "documentation": "The compiled function on success, or <code>nil</code> followed by an error message string on failure."
   },
   "@luau/global/loadstring": {
     "documentation": "Returns the provided code as a function that can be executed.",
@@ -4059,13 +4198,13 @@
       "@luau/global/loadstring/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "-- LoadStringEnabled must be turned on in ServerScriptService\nlocal compiled, errorMessage = loadstring(\"return 1 + 2\")\n\nif compiled then\n\tprint(compiled()) --> 3\nelse\n\tprint(\"Failed to load:\", errorMessage)\nend\n\n-- Invalid code returns nil followed by an error message\nlocal broken, syntaxError = loadstring(\"return +\")\nprint(broken, syntaxError) --> nil  <the syntax error>"
   },
   "@luau/global/newproxy/param/0": {
-    "documentation": ""
+    "documentation": "Whether to attach an empty metatable to the new userdata."
   },
   "@luau/global/newproxy/return/0": {
-    "documentation": ""
+    "documentation": "A new blank userdata, with an empty metatable attached if <code>addMetatable</code> is <code>true</code>."
   },
   "@luau/global/newproxy": {
     "documentation": "Creates a blank <code>userdata</code>, with the option for it to have a metatable.",
@@ -4079,7 +4218,7 @@
       "@luau/global/newproxy/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "-- Create a proxy with a metatable to implement custom tostring\nlocal proxy = newproxy(true)\nlocal mt = getmetatable(proxy)\n\nmt.__tostring = function()\n\treturn \"MyProxy\"\nend\n\nprint(tostring(proxy)) --> MyProxy\nprint(type(proxy)) --> userdata\n\n-- Without a metatable, a proxy is only a unique identity token\nlocal token = newproxy()\nprint(getmetatable(token)) --> nil"
   },
   "@luau/global/next/param/0": {
     "documentation": "The array to be traversed."
@@ -4088,10 +4227,10 @@
     "documentation": "The last key that was previously retrieved from a call to next."
   },
   "@luau/global/next/return/0": {
-    "documentation": ""
+    "documentation": "The next key in the table, or <code>nil</code> if the traversal is complete."
   },
   "@luau/global/next/return/1": {
-    "documentation": ""
+    "documentation": "The value associated with the returned key."
   },
   "@luau/global/next": {
     "documentation": "An iterator function for use in for loops.",
@@ -4110,16 +4249,19 @@
       "@luau/global/next/return/1"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local inventory = {sword = 1, shield = 2}\n\n-- Walk the table by hand, which is what a generic for loop does with pairs\nlocal key, value = next(inventory)\nwhile key ~= nil do\n\tprint(key, value) --> sword 1, shield 2 (in no guaranteed order)\n\tkey, value = next(inventory, key)\nend\n\n-- next returns nil for an empty table, which makes it a cheap emptiness check\nprint(next({}) == nil) --> true\nprint(next(inventory) == nil) --> false"
   },
   "@luau/global/pairs/param/0": {
     "documentation": "An array or dictionary table to iterate over."
   },
   "@luau/global/pairs/return/0": {
-    "documentation": ""
+    "documentation": "The <code>next</code> function as the iterator."
   },
   "@luau/global/pairs/return/1": {
-    "documentation": ""
+    "documentation": "The table <code>t</code> passed as the invariant state."
+  },
+  "@luau/global/pairs/return/2": {
+    "documentation": "The initial control value <code>nil</code>."
   },
   "@luau/global/pairs": {
     "documentation": "Returns an iterator function and the provided table for use in a <code>for</code> loop.",
@@ -4131,7 +4273,8 @@
     ],
     "returns": [
       "@luau/global/pairs/return/0",
-      "@luau/global/pairs/return/1"
+      "@luau/global/pairs/return/1",
+      "@luau/global/pairs/return/2"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
     "code_sample": "local scores = {\n    [\"John\"] = 5,\n    [\"Sally\"] = 10\n}\n\nfor name, score in pairs(scores) do\n    print(name .. \" has score: \" .. score)\nend"
@@ -4143,10 +4286,10 @@
     "documentation": "The arguments to send to <code>func</code> when executing."
   },
   "@luau/global/pcall/return/0": {
-    "documentation": ""
+    "documentation": "<code>true</code> if <code>func</code> executed without errors, <code>false</code> otherwise."
   },
   "@luau/global/pcall/return/1": {
-    "documentation": ""
+    "documentation": "All return values of <code>func</code> on success, or the error message on failure."
   },
   "@luau/global/pcall": {
     "documentation": "Runs the provided function and catches any error it throws, returning the function's success and its results.",
@@ -4180,7 +4323,7 @@
     ],
     "returns": [],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "print(\"Hello\", 42, true, nil) --> Hello 42 true nil\n\n-- A __tostring metamethod controls how a table is printed\nlocal point = setmetatable({}, {\n\t__tostring = function()\n\t\treturn \"Point(1, 2)\"\n\tend,\n})\nprint(point) --> Point(1, 2)"
   },
   "@luau/global/rawequal/param/0": {
     "documentation": "The first variable to compare."
@@ -4189,7 +4332,7 @@
     "documentation": "The second variable to compare."
   },
   "@luau/global/rawequal/return/0": {
-    "documentation": ""
+    "documentation": "<code>true</code> if <code>v1</code> and <code>v2</code> are primitively equal without metamethod invocation, <code>false</code> otherwise."
   },
   "@luau/global/rawequal": {
     "documentation": "Returns whether <code>v1</code> is equal to <code>v2</code>, bypassing their metamethods.",
@@ -4207,7 +4350,7 @@
       "@luau/global/rawequal/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local a = setmetatable({}, {__eq = function() return true end})\nlocal b = setmetatable({}, {__eq = function() return true end})\nprint(a == b) --> true (metamethod fires)\nprint(rawequal(a, b)) --> false (different objects)\nprint(rawequal(a, a)) --> true (same object)"
   },
   "@luau/global/rawget/param/0": {
     "documentation": "The table to be referenced."
@@ -4216,7 +4359,7 @@
     "documentation": "The index to get from <code>t</code>."
   },
   "@luau/global/rawget/return/0": {
-    "documentation": ""
+    "documentation": "The value stored at <code>t[index]</code>, or <code>nil</code> if the key does not exist in the table itself."
   },
   "@luau/global/rawget": {
     "documentation": "Gets the real value of <code>table[index]</code>, bypassing any metamethods.",
@@ -4234,13 +4377,13 @@
       "@luau/global/rawget/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local fallback = {x = 10}\nlocal t = setmetatable({}, {__index = fallback})\nprint(t.x) --> 10 (found via __index)\nprint(rawget(t, \"x\")) --> nil (not in t itself)\nt.y = 20\nprint(rawget(t, \"y\")) --> 20 (stored directly in t)"
   },
   "@luau/global/rawlen/param/0": {
     "documentation": "The table to be referenced."
   },
   "@luau/global/rawlen/return/0": {
-    "documentation": ""
+    "documentation": "The raw length of the table or string without metamethod invocation."
   },
   "@luau/global/rawlen": {
     "documentation": "Returns the length of the string or table, bypassing any metamethods.",
@@ -4254,7 +4397,7 @@
       "@luau/global/rawlen/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local t = setmetatable({1, 2, 3}, {__len = function() return 999 end})\nprint(#t) --> 999 (metamethod fires)\nprint(rawlen(t)) --> 3 (actual array length)\nprint(rawlen(\"hello\")) --> 5"
   },
   "@luau/global/rawset/param/0": {
     "documentation": "The table to be referenced."
@@ -4266,7 +4409,7 @@
     "documentation": "The value to be set to a specified <code>index</code> in table <code>t</code>."
   },
   "@luau/global/rawset/return/0": {
-    "documentation": ""
+    "documentation": "The table <code>t</code> that was passed in, allowing chained calls."
   },
   "@luau/global/rawset": {
     "documentation": "Sets the real value of <code>table[index]</code>, bypassing any metamethods.",
@@ -4288,7 +4431,7 @@
       "@luau/global/rawset/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local log = {}\nlocal proxy = setmetatable({}, {\n\t__newindex = function(t, k, v)\n\t\ttable.insert(log, k)\n\t\trawset(t, k, v) -- actually store the value\n\tend,\n})\n\nrawset(proxy, \"x\", 42) -- bypasses __newindex; no log entry\nproxy.y = 7 -- triggers __newindex; log entry created\nprint(proxy.x, proxy.y) --> 42  7\nprint(#log) --> 1 (only \"y\" was logged)"
   },
   "@luau/global/require/param/0": {
     "documentation": "The path to a file or a directory that will be executed to retrieve the return value it provides. Paths may use aliases defined in <code>.config.luau</code> or <code>.luaurc</code>. If the path is a file, executes that file. If the path is a directory, finds an <code>init.luau</code> or <code>init.lua</code> file inside of that directory to execute."
@@ -4317,7 +4460,7 @@
     "documentation": "A tuple of arguments."
   },
   "@luau/global/select/return/0": {
-    "documentation": ""
+    "documentation": "All arguments after position <code>index</code>, or the count of arguments if <code>index</code> is <code>\"#\"</code>."
   },
   "@luau/global/select": {
     "documentation": "Returns all arguments after the given index.",
@@ -4344,7 +4487,7 @@
     "documentation": "The function environment table to set for the specified function."
   },
   "@luau/global/setfenv/return/0": {
-    "documentation": ""
+    "documentation": "The function whose environment was set, or no value if <code>f</code> is <code>0</code>."
   },
   "@luau/global/setfenv": {
     "documentation": "<strong>Deprecated:</strong> This function allows uncontrolled change of the global/function environment and disables script optimizations. Changes to the environment are not tracked by the script analysis tooling and may result in missing or incorrect warnings.<br>Sets the given function's environment.",
@@ -4362,7 +4505,7 @@
       "@luau/global/setfenv/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local function greet()\n\treturn greeting\nend\n\n-- Give the function its own environment\nsetfenv(greet, {greeting = \"hello from a custom environment\"})\nprint(greet()) --> hello from a custom environment"
   },
   "@luau/global/setmetatable/param/0": {
     "documentation": "The table to set the metatable of."
@@ -4371,7 +4514,7 @@
     "documentation": "If <code>nil</code>, the metatable of the given table <code>t</code> is removed. Otherwise, the metatable to set for the given table <code>t</code>."
   },
   "@luau/global/setmetatable/return/0": {
-    "documentation": ""
+    "documentation": "The table <code>t</code> that was passed in, with its metatable now set to <code>newMeta</code>."
   },
   "@luau/global/setmetatable": {
     "documentation": "Sets the given table's metatable.",
@@ -4398,7 +4541,7 @@
     "documentation": "The numerical base to convert <code>arg</code> into."
   },
   "@luau/global/tonumber/return/0": {
-    "documentation": ""
+    "documentation": "The numeric value of <code>arg</code> in the given base, or <code>nil</code> if conversion is not possible."
   },
   "@luau/global/tonumber": {
     "documentation": "Returns the provided value converted to a number, or <code>nil</code> if impossible.",
@@ -4422,7 +4565,7 @@
     "documentation": "The object to be converted into a string."
   },
   "@luau/global/tostring/return/0": {
-    "documentation": ""
+    "documentation": "A string representation of <code>e</code>, using the <code>__tostring</code> metamethod if available."
   },
   "@luau/global/tostring": {
     "documentation": "Returns the provided value converted to a string, or <code>nil</code> if impossible.",
@@ -4442,7 +4585,7 @@
     "documentation": "The object to return the type of."
   },
   "@luau/global/type/return/0": {
-    "documentation": ""
+    "documentation": "The basic type name of <code>v</code> as a string (e.g. <code>\"number\"</code>, <code>\"string\"</code>, <code>\"table\"</code>)."
   },
   "@luau/global/type": {
     "documentation": "Returns the basic type of the provided object.",
@@ -4456,7 +4599,7 @@
       "@luau/global/type/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "print(type(nil)) --> nil\nprint(type(42)) --> number\nprint(type(\"text\")) --> string\nprint(type(true)) --> boolean\nprint(type({})) --> table\nprint(type(print)) --> function\nprint(type(coroutine.create(print))) --> thread\nprint(type(newproxy())) --> userdata\nprint(type(buffer.create(8))) --> buffer\nprint(type(vector.create(1, 2, 3))) --> vector"
   },
   "@luau/global/unpack/param/0": {
     "documentation": "The list of elements to be unpacked."
@@ -4468,7 +4611,7 @@
     "documentation": "The index of the last element to unpack."
   },
   "@luau/global/unpack/return/0": {
-    "documentation": ""
+    "documentation": "The elements <code>list[i]</code> through <code>list[j]</code> as separate return values."
   },
   "@luau/global/unpack": {
     "documentation": "Returns all elements from the given list as a tuple.",
@@ -4490,7 +4633,7 @@
       "@luau/global/unpack/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "local t = {10, 20, 30, 40, 50}\nprint(unpack(t)) --> 10  20  30  40  50\nprint(unpack(t, 2, 4)) --> 20  30  40\n\n-- Common pattern: forwarding a stored argument list\nlocal function describe(count, greeting, flag)\n\tprint(count, greeting, flag)\nend\n\nlocal args = {1, \"hello\", true}\ndescribe(unpack(args)) --> 1  hello  true"
   },
   "@luau/global/xpcall/param/0": {
     "documentation": "The function to be called in protected mode."
@@ -4499,13 +4642,13 @@
     "documentation": "The function to be used as an error handle if xpcall catches an error."
   },
   "@luau/global/xpcall/param/2": {
-    "documentation": ""
+    "documentation": "Additional arguments passed to <code>f</code> when it is called."
   },
   "@luau/global/xpcall/return/0": {
-    "documentation": ""
+    "documentation": "<code>true</code> if <code>f</code> executed without errors, <code>false</code> otherwise."
   },
   "@luau/global/xpcall/return/1": {
-    "documentation": ""
+    "documentation": "All return values of <code>f</code> on success, or the result of <code>err(errorObject)</code> on failure."
   },
   "@luau/global/xpcall": {
     "documentation": "Similar to <code>pcall()</code> except it uses a custom error handler.",
@@ -4533,12 +4676,12 @@
   "@luau/global/_G": {
     "documentation": "A table that is shared between all scripts of the same context level.",
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "-- Script A stores a value in _G\n_G.mySharedValue = \"hello from Script A\"\n\n-- Script B, running at the same context level, can read it\nprint(_G.mySharedValue) --> hello from Script A\n\n-- Any function can read and update shared state, too\n_G.counter = (_G.counter or 0) + 1\nprint(_G.counter) --> 1"
   },
   "@luau/global/_VERSION": {
     "documentation": "A global variable that holds a string containing the current interpreter version.",
     "learn_more_link": "https://luau.org/library/#global-functions",
-    "code_sample": ""
+    "code_sample": "print(_VERSION) --> Luau\nprint(type(_VERSION)) --> string"
   },
   "@luau/global/vector": {
     "documentation": "A library of vector functions.",
@@ -4564,16 +4707,16 @@
     "code_sample": ""
   },
   "@luau/global/vector.create/param/0": {
-    "documentation": ""
+    "documentation": "The x component of the new vector."
   },
   "@luau/global/vector.create/param/1": {
-    "documentation": ""
+    "documentation": "The y component of the new vector."
   },
   "@luau/global/vector.create/param/2": {
-    "documentation": ""
+    "documentation": "The z component of the new vector. Defaults to <code>0</code> when omitted."
   },
   "@luau/global/vector.create/return/0": {
-    "documentation": ""
+    "documentation": "A new vector with the specified x, y, and z component values."
   },
   "@luau/global/vector.create": {
     "documentation": "Creates a new vector with the given component values.",
@@ -4595,13 +4738,13 @@
       "@luau/global/vector.create/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local full = vector.create(1, 2, 3)\nprint(full.x, full.Y, full.z) --> 1 2 3\n\nprint(vector.create(1, 2) == vector.create(1, 2, 0)) --> true"
   },
   "@luau/global/vector.magnitude/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose magnitude is computed."
   },
   "@luau/global/vector.magnitude/return/0": {
-    "documentation": ""
+    "documentation": "The Euclidean length of the vector."
   },
   "@luau/global/vector.magnitude": {
     "documentation": "Calculates the magnitude of a given vector.",
@@ -4615,13 +4758,13 @@
       "@luau/global/vector.magnitude/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.magnitude(vector.create(3, 4, 0))) --> 5\nprint(vector.magnitude(vector.zero)) --> 0"
   },
   "@luau/global/vector.normalize/param/0": {
-    "documentation": ""
+    "documentation": "The vector to normalize."
   },
   "@luau/global/vector.normalize/return/0": {
-    "documentation": ""
+    "documentation": "A unit vector pointing in the same direction as the input."
   },
   "@luau/global/vector.normalize": {
     "documentation": "Computes the normalized version (unit vector) of a given vector.",
@@ -4635,16 +4778,16 @@
       "@luau/global/vector.normalize/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.normalize(vector.create(0, 10, 0))) --> 0, 1, 0\nprint(vector.magnitude(vector.normalize(vector.create(3, 4, 12)))) --> 1\n\nlocal degenerate = vector.normalize(vector.zero)\nprint(degenerate.x ~= degenerate.x) --> true"
   },
   "@luau/global/vector.cross/param/0": {
-    "documentation": ""
+    "documentation": "The first operand vector."
   },
   "@luau/global/vector.cross/param/1": {
-    "documentation": ""
+    "documentation": "The second operand vector."
   },
   "@luau/global/vector.cross/return/0": {
-    "documentation": ""
+    "documentation": "A vector perpendicular to both inputs whose magnitude equals the area of the parallelogram they span."
   },
   "@luau/global/vector.cross": {
     "documentation": "Computes the cross product of two vectors.",
@@ -4662,16 +4805,16 @@
       "@luau/global/vector.cross/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local xAxis = vector.create(1, 0, 0)\nlocal yAxis = vector.create(0, 1, 0)\nprint(vector.cross(xAxis, yAxis)) --> 0, 0, 1\nprint(vector.cross(yAxis, xAxis)) --> 0, 0, -1"
   },
   "@luau/global/vector.dot/param/0": {
-    "documentation": ""
+    "documentation": "The first operand vector."
   },
   "@luau/global/vector.dot/param/1": {
-    "documentation": ""
+    "documentation": "The second operand vector."
   },
   "@luau/global/vector.dot/return/0": {
-    "documentation": ""
+    "documentation": "The scalar dot product of the two vectors."
   },
   "@luau/global/vector.dot": {
     "documentation": "Computes the dot product of two vectors.",
@@ -4689,19 +4832,19 @@
       "@luau/global/vector.dot/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.dot(vector.create(1, 2, 3), vector.create(4, 5, 6))) --> 32\nprint(vector.dot(vector.create(1, 0, 0), vector.create(0, 1, 0))) --> 0"
   },
   "@luau/global/vector.angle/param/0": {
-    "documentation": ""
+    "documentation": "The first vector."
   },
   "@luau/global/vector.angle/param/1": {
-    "documentation": ""
+    "documentation": "The second vector."
   },
   "@luau/global/vector.angle/param/2": {
-    "documentation": ""
+    "documentation": "An optional reference axis used to determine the sign of the returned angle."
   },
   "@luau/global/vector.angle/return/0": {
-    "documentation": ""
+    "documentation": "The angle between the two vectors in radians, signed if an axis is provided."
   },
   "@luau/global/vector.angle": {
     "documentation": "Computes the angle between two vectors in radians.",
@@ -4723,13 +4866,13 @@
       "@luau/global/vector.angle/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local xAxis = vector.create(1, 0, 0)\nlocal yAxis = vector.create(0, 1, 0)\nlocal halfPi = math.pi / 2\n\nprint(vector.angle(xAxis, yAxis) == halfPi) --> true\nprint(vector.angle(xAxis, yAxis, vector.create(0, 0, 1)) == halfPi) --> true\nprint(vector.angle(xAxis, yAxis, vector.create(0, 0, -1)) == -halfPi) --> true"
   },
   "@luau/global/vector.floor/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose components are rounded down."
   },
   "@luau/global/vector.floor/return/0": {
-    "documentation": ""
+    "documentation": "A new vector with each component rounded down to the nearest integer."
   },
   "@luau/global/vector.floor": {
     "documentation": "Applies <code>math.floor()</code> to every component of the input vector.",
@@ -4743,13 +4886,13 @@
       "@luau/global/vector.floor/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.floor(vector.create(1.7, -1.2, 3))) --> 1, -2, 3"
   },
   "@luau/global/vector.ceil/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose components are rounded up."
   },
   "@luau/global/vector.ceil/return/0": {
-    "documentation": ""
+    "documentation": "A new vector with each component rounded up to the nearest integer."
   },
   "@luau/global/vector.ceil": {
     "documentation": "Applies <code>math.ceil()</code> to every component of the input vector.",
@@ -4763,13 +4906,13 @@
       "@luau/global/vector.ceil/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.ceil(vector.create(1.2, -1.7, 3))) --> 2, -1, 3"
   },
   "@luau/global/vector.abs/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose components are made absolute."
   },
   "@luau/global/vector.abs/return/0": {
-    "documentation": ""
+    "documentation": "A new vector with each component replaced by its absolute value."
   },
   "@luau/global/vector.abs": {
     "documentation": "Applies <code>math.abs()</code> to every component of the input vector.",
@@ -4783,13 +4926,13 @@
       "@luau/global/vector.abs/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.abs(vector.create(-1, 2, -3))) --> 1, 2, 3"
   },
   "@luau/global/vector.sign/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose component signs are extracted."
   },
   "@luau/global/vector.sign/return/0": {
-    "documentation": ""
+    "documentation": "A new vector where each component is the sign of the corresponding input component."
   },
   "@luau/global/vector.sign": {
     "documentation": "Applies <code>math.sign()</code> to every component of the input vector.",
@@ -4803,19 +4946,19 @@
       "@luau/global/vector.sign/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "print(vector.sign(vector.create(-3.5, 0, 8))) --> -1, 0, 1"
   },
   "@luau/global/vector.clamp/param/0": {
-    "documentation": ""
+    "documentation": "The vector whose components are clamped."
   },
   "@luau/global/vector.clamp/param/1": {
-    "documentation": ""
+    "documentation": "The vector of per-component minimum bounds."
   },
   "@luau/global/vector.clamp/param/2": {
-    "documentation": ""
+    "documentation": "The vector of per-component maximum bounds. Each component must be greater than or equal to the corresponding component of <code>min</code>."
   },
   "@luau/global/vector.clamp/return/0": {
-    "documentation": ""
+    "documentation": "A new vector with each component clamped between the corresponding components of <code>min</code> and <code>max</code>."
   },
   "@luau/global/vector.clamp": {
     "documentation": "Applies <code>math.clamp()</code> to every component of the input vector.",
@@ -4840,16 +4983,16 @@
     "code_sample": ""
   },
   "@luau/global/vector.lerp/param/0": {
-    "documentation": ""
+    "documentation": "The starting vector (returned when <code>alpha</code> is <code>0</code>)."
   },
   "@luau/global/vector.lerp/param/1": {
-    "documentation": ""
+    "documentation": "The ending vector (returned when <code>alpha</code> is <code>1</code>)."
   },
   "@luau/global/vector.lerp/param/2": {
-    "documentation": ""
+    "documentation": "The interpolation fraction. Not clamped to <code>[0, 1]</code>."
   },
   "@luau/global/vector.lerp/return/0": {
-    "documentation": ""
+    "documentation": "A vector interpolated component-wise between <code>vec1</code> and <code>vec2</code>."
   },
   "@luau/global/vector.lerp": {
     "documentation": "Returns a vector linearly interpolated between two vectors by a fractional alpha.",
@@ -4871,13 +5014,13 @@
       "@luau/global/vector.lerp/return/0"
     ],
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local start = vector.zero\nlocal finish = vector.create(10, 20, 30)\nprint(vector.lerp(start, finish, 0.5)) --> 5, 10, 15\nprint(vector.lerp(start, finish, 1.5)) --> 15, 30, 45"
   },
   "@luau/global/vector.max/param/0": {
-    "documentation": ""
+    "documentation": "One or more vectors to compare component-wise."
   },
   "@luau/global/vector.max/return/0": {
-    "documentation": ""
+    "documentation": "A new vector where each component is the maximum of the corresponding components across all inputs."
   },
   "@luau/global/vector.max": {
     "documentation": "Applies <code>math.max()</code> to the corresponding components of the input vectors.",
@@ -4894,10 +5037,10 @@
     "code_sample": ""
   },
   "@luau/global/vector.min/param/0": {
-    "documentation": ""
+    "documentation": "One or more vectors to compare component-wise."
   },
   "@luau/global/vector.min/return/0": {
-    "documentation": ""
+    "documentation": "A new vector where each component is the minimum of the corresponding components across all inputs."
   },
   "@luau/global/vector.min": {
     "documentation": "Applies <code>math.min()</code> to the corresponding components of the input vectors.",
@@ -4916,11 +5059,11 @@
   "@luau/global/vector.zero": {
     "documentation": "Constant vector with all components set to <code>0</code>.",
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local position = vector.create(4, 5, 6)\nprint(vector.zero) --> 0, 0, 0\nprint(position + vector.zero == position) --> true"
   },
   "@luau/global/vector.one": {
     "documentation": "Constant vector with all components set to <code>1</code>.",
     "learn_more_link": "https://luau.org/library/#vector-library",
-    "code_sample": ""
+    "code_sample": "local size = vector.create(2, 3, 4)\nprint(vector.one) --> 1, 1, 1\nprint(size * vector.one == size) --> true\nprint(vector.one * 5) --> 5, 5, 5"
   }
 }
